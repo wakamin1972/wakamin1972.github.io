@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="生成AIによる情報加工の利用時への部分的移動と、情報発信思想の回帰を検討する暫定研究記録。">
+<link rel="canonical" href="https://wakamin1972.github.io/research/deferred-information-processing/">
+<title>情報加工の遅延 v0.1 / Deferred Information Processing | モノノミ研究所</title>
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../report.css">
+</head>
+<body>
+<div class="page report-page">
+<header><a href="../../">MONONOMI LAB.</a><span>KYOTO, JAPAN</span></header>
+<main><article aria-labelledby="report-title">
+<section class="identity">
+<h1 id="report-title">情報加工の遅延 v0.1</h1>
+<p>生成AI時代における情報発信思想の回帰</p>
+<p><strong>Deferred Information Processing v0.1: Revisiting Open
+Information Publishing in the Age of Generative AI</strong></p>
+<p>モノノミ研究所 | 2026年12月30日 | v0.1<br />
+暫定研究記録（暫定公開版／探索的文献照合・実証未実施）</p>
+</section><nav class="report-nav" aria-label="研究資料の導線"><a href="../">研究資料一覧</a> ／ <a href="research-v0.1.pdf">PDF</a> ／ <a href="README.md">Markdown原本</a></nav><div class="report-body"><h2 id="概要">概要</h2>
+<p>本稿は、生成AIの普及に伴い、情報の要約・選択・翻訳・再構成などの一部が、発信者による公開前の工程から、受信者の目的が判明した利用時の工程へ移る可能性を検討する。この変化を暫定的に「情報加工の遅延」と呼ぶ。新潟のこたつ忘年会に対する視聴者の編集への違和感と、モノノミ研究所がnote中心の発信からGitHub上の原典蓄積を重視するようになった事例を出発点とする。テッド・ネルソンのハイパーテキスト構想、Webのプラットフォーム化、FAIR原則、AIによる学術情報の個別化を参照し、思想的回帰と技術的発展の関係を考察する。発信者が担うべき情報品質の確保と、利用時に委ねられる加工を区別し、編集・広報・Web制作・研究活動の職能再編を仮説として提示する。社会全体の変化や学術的新規性を確立するものではない。</p>
+<p><strong>キーワード：</strong>
+情報加工の遅延、ハイパーテキスト、原典、利用時加工、情報発信、生成AI、職能再編</p>
+<section class="english-summary" lang="en"><h2 id="abstract">Abstract</h2>
+<p>This exploratory research note proposes deferred information
+processing as a shift of selected transformations, such as
+summarization, translation, selection and reorganization, from
+pre-publication production to the point of use, when a recipient’s
+purpose is known. It draws on qualitative audience reactions to
+television editing and Mononomi Lab’s source-oriented publishing
+experiment using GitHub alongside note. It relates the hypothesis to Ted
+Nelson’s hypertext vision, web platformization, FAIR principles and
+AI-enabled adaptive scholarly reading. The proposed return to open,
+recomposable information is not a literal reversal: generative AI
+introduces a new intermediary with both enabling and gatekeeping
+capabilities. The note distinguishes source integrity from presentation
+choices, examines implications for editorial and web-related work, and
+proposes falsifiable evaluation criteria. Its originality,
+generalizability and empirical validity remain open questions.</p>
+<p><strong>Keywords:</strong> Deferred information processing;
+hypertext; source integrity; on-demand transformation; generative AI;
+publishing; division of labor.</p>
+</section><h2 id="研究の出発点と位置づけ">1. 研究の出発点と位置づけ</h2>
+<p>2026年12月、新潟総合テレビ（NST）とReHacQのこたつ忘年会の字幕および視聴者コメントを観測した。視聴者の中には、テレビ的な編集や効果音によって会話の連続性が失われると感じ、編集なしの版を求める者がいた。他方、編集によって見やすくなったという反応も存在する。</p>
+<p><strong>観測事実：</strong>
+提供されたコメント記録には、ノーカット版を希望する投稿（資料A2、399・409・881・2060・2315・2487行）、編集を肯定する投稿（1800行）、場の雰囲気の共有が演出によって妨げられるという投稿（2365–2366行）がある。これらは反応の存在を示すが、視聴者全体の割合を示すものではない。字幕には自動認識の誤変換があり、映像や未編集素材との比較はしていない。</p>
+<p><strong>解釈：</strong>
+発信側が理解を助けるために行う編集は、受信側が別の価値を求める場合には情報の欠損として知覚され得る。情報を得たい視聴者と、その場にいるような体験を求める視聴者とでは、同じ編集に対する評価が異なる可能性がある。</p>
+<p>研究所のnoteとGitHubの使い分けを考える過程でも類似した問題が生じた。読みやすい記事を事前に完成させることと、研究内容を原典として保存し、必要に応じて後から加工できることは、同じ目的ではない。</p>
+<p><strong>研究質問：</strong>
+生成AIが情報の再構成を支援する環境では、発信者が事前に決定していた加工のうち、何を利用時まで保留できるのか。その変化は情報流通における権限、責任、費用および職能の配置に何をもたらすのか。</p>
+<h2 id="概念定義情報加工の遅延">2. 概念定義：情報加工の遅延</h2>
+<p>本稿でいう情報加工とは、既存情報の選択、削除、順序変更、要約、翻訳、説明の付加、表現形式の変換など、受信者が接する情報の形を変える行為である。情報の生成・観測・検証そのものとは区別する。</p>
+<p>情報加工の遅延（Deferred Information
+Processing）とは、<strong>受信者や用途を事前に固定する必要のない加工について、原典を維持したまま決定と実行を利用時まで保留する設計原則</strong>である。処理を単に遅くする意味ではない。また既存の学術用語としての定着や独自性を主張する名称ではない。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="表（横にスクロールできます）"><table>
+<thead>
+<tr class="header">
+<th>観測軸</th>
+<th>公開前加工の典型</th>
+<th>利用時加工の典型</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>主体</td>
+<td>発信者、編集者</td>
+<td>受信者、受信者のAI、サービス提供者</td>
+</tr>
+<tr class="even">
+<td>時点</td>
+<td>公開・配信前</td>
+<td>取得後または問い合わせ時</td>
+</tr>
+<tr class="odd">
+<td>目的</td>
+<td>想定された読者への説明</td>
+<td>実際の問い・文脈への応答</td>
+</tr>
+<tr class="even">
+<td>出力</td>
+<td>共通の編集済み表現</td>
+<td>読者・用途ごとに異なる派生表現</td>
+</tr>
+</tbody>
+</table></div>
+<p>加工の時点と主体は独立した観測軸である。出版社が利用時に個別化した文章を配信する場合、加工時点は移るが、権限が読者に移るとは限らない。利用時加工の増加を直ちに情報主権の回復とみなしてはならない。</p>
+<p><strong>原典の定義：</strong>
+本稿は、作成者が識別・管理する特定版の研究記録を原典と呼ぶ。研究者自身の認識については一次資料となり得るが、外部の社会現象についての記述は引用・分析・二次資料を含む。原典は無加工の現実ではなく、検証に戻れる基準となる成果物である。</p>
+<h2 id="思想的系譜ハイパーテキスト">3. 思想的系譜：ハイパーテキスト</h2>
+<p>テッド・ネルソンは1965年の論文で、複雑で変更可能な情報のつながりを扱うファイル構造を提案し、ハイパーテキストという概念を提示した
+[1]。その後のProject
+Xanaduでは、情報の再構成と原典との関係の維持を重視した。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="表（横にスクロールできます）"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>概念</th>
+<th>内容</th>
+<th>本稿との接続</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Hypertext</td>
+<td>非線形に関連づけられた文書・情報</td>
+<td>読む順序を単一に固定しない</td>
+</tr>
+<tr class="even">
+<td>Stretchtext</td>
+<td>読者の操作で文章の詳細度を変える仕組み [2]</td>
+<td>必要な粒度を利用時に選ぶ</td>
+</tr>
+<tr class="odd">
+<td>Transclusion</td>
+<td>別文書に内容を取り込みつつ原文脈との関係を保つ [3]</td>
+<td>派生表現から根拠へ戻る</td>
+</tr>
+<tr class="even">
+<td>Xanadu</td>
+<td>文書間の関係・再利用を扱う長期的な構想</td>
+<td>原典を維持しながら再構成する</td>
+</tr>
+</tbody>
+</table></div>
+<p>これらをすべて1965年の論文に帰属させることはできない。Stretchtextは後年の著作でも説明され、Transclusionはネルソン自身の解説で確認できる。</p>
+<p><strong>解釈：</strong>
+情報を完成されたページの順序から解放するという思想と、読者がAIを使って自ら必要な表現を生成するという発想には共通性がある。しかし、ネルソンの原典に接続された引用と、生成AIが確率的に文章を生成する過程は同一ではない。生成文は原典との関係を失ったり、原典にない事項を付加したりし得る。原典への追跡可能性は自動的に実現しない。</p>
+<h2 id="webの普及と商業化">4. Webの普及と商業化</h2>
+<p><strong>確認事実：</strong>
+CERNによれば、Webは1989年にティム・バーナーズ＝リーが研究者間の情報共有を目的として構想し、1993年にはCERNがWebソフトウェアをパブリックドメインに置いた
+[4]。一方、Helmond（2015）は、ソーシャルメディアの機能がWebへ分散する一方、プラットフォームに適したデータが再集中する過程を分析している
+[5]。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="表（横にスクロールできます）"><table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>概念的段階</th>
+<th>支配的になり得る設計課題</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1960年代以降：ハイパーテキスト構想</td>
+<td>接続、再構成、文脈の維持</td>
+</tr>
+<tr class="even">
+<td>1990年代：公開Webの普及</td>
+<td>情報の共有と相互参照</td>
+</tr>
+<tr class="odd">
+<td>2000–2010年代：Webの商業利用・プラットフォーム化</td>
+<td>集客、可視性、回遊、収益、データの集約</td>
+</tr>
+<tr class="even">
+<td>2020年代：生成AIの介在</td>
+<td>利用時の再構成、検索・選別・生成の新しい仲介</td>
+</tr>
+</tbody>
+</table></div>
+<p>この表は思想上の変化を捉えるための概念的整理であり、各年代の支配的構造を実測した歴史区分ではない。商業化以前にも編集・選別はあり、商業化以後も開かれた情報共有は継続している。編集には質の向上やアクセスの改善という正当な役割がある。</p>
+<p><strong>解釈：</strong>
+Web制作では、発信者が対象読者を定義し、導線や表示順序によって情報の到達方法を設計する。その設計は利用者の便益と事業者の目的の両方に資する場合がある。他方、指標を最大化するための表示最適化は、情報提供と読者の自由な再構成を必ずしも一致させない。</p>
+<h2 id="構造変化公開前から利用時へ">5. 構造変化：公開前から利用時へ</h2>
+<p>従来の情報流通モデルでも、読者は要約や解釈を自ら行い、図書館や専門家へ委ねてきた。生成AIはこの行為を初めて可能にしたのではない。自然言語による要求で加工できる範囲が広がり、加工に必要な手間が変化する点が重要である。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="表（横にスクロールできます）"><table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>公開前のモデル</th>
+<th>利用時のモデル</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>原典 → 想定読者向け編集 → 共通表現 → 読者</td>
+<td>原典の公開・保存 → 読者の問い＋AI → 個別の派生表現</td>
+</tr>
+<tr class="even">
+<td>読者像を先に決める</td>
+<td>利用目的を取得後に確定する</td>
+</tr>
+<tr class="odd">
+<td>表現を成果物として完成させる</td>
+<td>原典と派生表現を分離する</td>
+</tr>
+</tbody>
+</table></div>
+<p>図式における矢印は役割分担の模式化であり、実際には両モデルが併存し得る。発信者の要約も、選択可能な一つの派生表現として残せる。</p>
+<p><strong>中心仮説 H1（加工の移動）：</strong>
+原典への安定したアクセスがあり、利用時加工の費用と誤りを許容可能な水準に抑えられる領域では、読者別の事前加工が利用時加工へ部分的に移動する。</p>
+<p>個別化の便益は、利用者の目的の多様性が高い場合に大きくなり得る。一方、緊急情報、安全上の指示、厳密に定義された仕様や契約、規範的な告知では、発信者が統一した表現と必要事項を保証する価値が大きい。事前加工と利用時加工の適用範囲は領域によって異なる。</p>
+<h3 id="先行研究との照合">先行研究との照合</h3>
+<div class="table-scroll" tabindex="0" role="region" aria-label="表（横にスクロールできます）"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>文献・研究</th>
+<th>確認できた内容</th>
+<th>本稿との関係・限界</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Wilkinson et al.（2016）[6]</td>
+<td>FAIR原則：発見・アクセス・相互運用・再利用、機械処理を重視</td>
+<td>原典の再利用基盤。すべての資料を無条件に公開する要請ではない</td>
+</tr>
+<tr class="even">
+<td>Schultes（2023）[7]</td>
+<td>学術出版向けの機械処理可能なFAIRデジタルオブジェクト</td>
+<td>文書を機械が利用する設計。本稿の職能仮説とは別</td>
+</tr>
+<tr class="odd">
+<td>Lo et al.（2024）[8]</td>
+<td>Semantic Reader：PDFを補助する対話的読書UI</td>
+<td>固定文書と利用時の読書支援の併存</td>
+</tr>
+<tr class="even">
+<td>Kamińska（2025）[9]</td>
+<td>9本の論文、2種類の想定読者像を用いたAIによる個別化の探索</td>
+<td>目的別加工の技術的可能性。社会的普及の証明ではない</td>
+</tr>
+<tr class="odd">
+<td>Miao et al.（2026）[10]</td>
+<td>Paper2Agent：論文を研究の操作・再利用を支援するエージェントに変換</td>
+<td>文書の能動的利用。本稿の普通の要約より広い技術</td>
+</tr>
+<tr class="even">
+<td>Wilson（2026）[11]</td>
+<td>89文献のスコーピングレビューに基づき、生成AIを能動的仲介者とする情報行動モデルを提案</td>
+<td>仲介の不透明性・商業的最適化も考慮する必要</td>
+</tr>
+</tbody>
+</table></div>
+<p>上記は書誌情報と公開論文・抄録の該当箇所を確認した探索的照合である。効果量、実験手順の再現、全研究の体系的な比較は未実施である。読者別加工自体には明確な先行研究があり、本稿の名称や着眼点だけで新規性は主張できない。</p>
+<h2 id="情報発信思想の回帰螺旋としての変化">6.
+情報発信思想の回帰：螺旋としての変化</h2>
+<p><strong>解釈：</strong>
+情報の接続と再構成を利用者に開くという初期ハイパーテキストの思想が、生成AIという異なる実現手段によって再び重要になりつつある可能性がある。これは同じ技術へ戻るのではなく、類似した思想が異なる社会的・技術的条件で再出現するという意味で螺旋的である。</p>
+<p>ただし、回帰には二つの方向があり得る。</p>
+<ul>
+<li>開放方向：受信者が原典に直接アクセスし、複数の方法で理解・検証・再構成できる。</li>
+<li>再集中方向：AI事業者が取得する原典・生成する回答・表示する出典を決め、受信者がその判断に依存する。</li>
+</ul>
+<p>Helmondのプラットフォーム化の分析 [5] とWilsonのAI仲介モデル [11]
+は、後者を検討する理由になる。AIが受信者側の道具であることと、受信者が情報流通を制御できることは別である。</p>
+<p><strong>仮説 H2（条件つきの回帰）：</strong>
+原典への直接アクセス、根拠の追跡可能性、加工方法の選択可能性が確保される場合に、利用時加工は受信者の選択範囲を広げる。これらが欠ければ、むしろ新たな仲介者への権限集中が生じ得る。</p>
+<h2 id="職能の変容加工する人から加工可能性を設計する人へ">7.
+職能の変容：加工する人から加工可能性を設計する人へ</h2>
+<p>目的別の表現生成が容易になったとしても、正確な情報を作ること、根拠を確認すること、意味を保証することは残る。加工の負担をなくすことではなく、負担・責任・価値の配置が変化するという仮説である。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="表（横にスクロールできます）"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>職能</th>
+<th>従来の典型的な業務</th>
+<th>今後の追加・重点化候補</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>編集</td>
+<td>選択・要約・表現統一</td>
+<td>原資料の保全、欠落と誤読の防止、派生版の検証</td>
+</tr>
+<tr class="even">
+<td>広報</td>
+<td>読ませ方、届け方の設計</td>
+<td>正確な事実・対象範囲・更新情報の提示</td>
+</tr>
+<tr class="odd">
+<td>Web制作</td>
+<td>ページ・導線・UX設計</td>
+<td>意味構造、恒久URL、アクセシビリティ、版の整合</td>
+</tr>
+<tr class="even">
+<td>研究活動</td>
+<td>読み物としての成果発表</td>
+<td>根拠・仮説・反証条件・改訂履歴の明示</td>
+</tr>
+<tr class="odd">
+<td>受信者</td>
+<td>情報の探索・読解</td>
+<td>問いの設定、加工の指示、出典確認</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>仮説 H3（職能の再編）：</strong>
+利用時加工が採用される組織では、対象者ごとの事前表現を作成する工数の一部が、原典品質の確保、構造化、出典管理、AI出力の品質評価へ移る。その結果として雇用総量や職業の価値が必ず減少するとは限らない。</p>
+<h2 id="実践事例モノノミ研究所">8. 実践事例：モノノミ研究所</h2>
+<p><strong>観測事実：</strong> 研究所はGitHub
+Pagesを研究資料の公開基盤として運用している。既存の「ゼロオピニオン」v0.1（2026年12月30日）の公開リポジトリには、日英タイトル・英語概要、HTML本文、PDF・Markdownへの導線が確認できる
+[A3]。noteにも研究所のマガジンがある
+[A4]。今回の対話では、発見・導入のためのnoteと、原典の維持・再利用のためのGitHubを役割分担させる考えが提示された。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="表（横にスクロールできます）"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>層</th>
+<th>役割</th>
+<th>方針</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Markdown</td>
+<td>編集・管理する原本</td>
+<td>見出し、出典、版、事実・解釈・仮説を明示</td>
+</tr>
+<tr class="even">
+<td>HTML</td>
+<td>Web上の閲覧・参照</td>
+<td>意味的な見出し、直接参照可能なURL、日英概要</td>
+</tr>
+<tr class="odd">
+<td>PDF</td>
+<td>特定版の固定保存・読書</td>
+<td>同一本文、版・日付の維持</td>
+</tr>
+<tr class="even">
+<td>note</td>
+<td>発見と交流・理解の入口</td>
+<td>読者向け解説を原典と区別し、原典へリンク</td>
+</tr>
+<tr class="odd">
+<td>AI</td>
+<td>利用時加工</td>
+<td>読者の問いに応じて要約、比較、翻訳、批判</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>解釈：</strong>
+この運用は加工済み表現を廃止するものではなく、原典と表現を分離し、読者がどの層を利用するか選べるようにする試みである。GitHubを使うだけで永続性・検索性・可用性が保証されるわけではない。noteでも原典を保存でき、GitHubでも集客を志向できる。媒体の優劣ではなく運用原則の差が研究対象である。</p>
+<p>研究所は本稿で提案する方式を試すN＝1の実践事例となる。ただし、AIからの参照実績や読者の満足度、制作費用の変化は未測定である。</p>
+<h2 id="適用限界と反証可能性">9. 適用限界と反証可能性</h2>
+<p>利用時加工に委ねてはいけないものは、正確な観測・検証、発信者としての責任、必要な限定条件、公開権限の確認、著作権・個人情報の配慮である。原典を維持することと、すべての未編集素材を公開することは同じではない。</p>
+<p>また、要約による重要条件の脱落、誤情報の生成、読者の関心に偏った選択、AI利用の費用や技能格差、提供者による選別、原典へのアクセス障害が考えられる。加工の負担を受信者に移すだけで社会全体の費用が増える場合もある。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="表（横にスクロールできます）"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>仮説</th>
+<th>観測・評価方法</th>
+<th>反証・修正を要する結果</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>H1：加工の移動</td>
+<td>公開前と利用時の加工時間、読者別派生版の生成件数</td>
+<td>事前加工が減らず、総工数も増加し続ける</td>
+</tr>
+<tr class="even">
+<td>H2：受信者の選択範囲</td>
+<td>原典到達率、根拠確認率、読者の選択肢、要約間の差分</td>
+<td>AI利用で根拠確認や選択可能性が低下する</td>
+</tr>
+<tr class="odd">
+<td>H3：職能の再編</td>
+<td>同じ組織の工数・業務記録の時系列比較</td>
+<td>原典品質等への工数移動が見られない、または品質低下が継続する</td>
+</tr>
+</tbody>
+</table></div>
+<p>単一の事例で社会全体の仮説を反証できるとは限らない。対象・期間・比較条件を定めたうえで効果の方向を評価する。現段階ではこの表は実測結果ではなく、今後の検証計画である。</p>
+<h2 id="今後の研究と暫定結論">10. 今後の研究と暫定結論</h2>
+<p>先行試験として、同一のレポートについて、(A) 編集済みの解説記事、(B)
+原典を構造化した資料、(C)
+原典と解説を併存させた資料を用意する。同じ質問を、異なる読者像と複数のAIで処理し、条件を揃える。原典へのアクセスを許可しない条件と許可する条件は区別する。</p>
+<p>評価項目は、重要な根拠・限定条件の保持率、事実と仮説の識別率、参照の正確性、問いへの適合度、作成・確認時間とする。基準となる正答・重要事項リストを原典の作成者が事前に作り、可能なら第三者による評価を加える。AIのモデル・利用日・指示・参照版を記録し、同一条件での再試行を行う。追加の実験として、読者が原典を直接読めることと、AIを介したことの効果を分離する。</p>
+<p>本稿の仮説は、情報発信の価値が一律に加工から保管へ移るというものではない。受信者の用途が多様であり、正確な原典と追跡可能な加工手段が存在する場合に、決定を利用時まで保留するという選択肢が拡大する可能性を示した。</p>
+<p><strong>情報を届けることと、情報を利用可能な状態にすることを分けて考える。発信者が原典を確かなものとして残し、受信者が自らの文脈で意味を編成する。その可能性と制約を同時に観測することが、本研究の目的である。</strong></p>
+<h2 id="参考文献観測資料">参考文献・観測資料</h2>
+<p>以下の外部文献は2026年12月30日に公開書誌・本文または抄録を照合。文献番号は本稿内の参照に対応する。</p>
+<ol type="1">
+<li>Nelson, T. H. (1965). A File Structure for the Complex, the
+Changing, and the Indeterminate. Proceedings of the 20th ACM National
+Conference, 84–100. <a
+href="https://xanadu.com/HART%2CFulltext.pdf">著者サイト掲載の再録</a>
+／ <a href="https://dl.acm.org/citation.cfm?id=806036">ACM書誌</a></li>
+<li>Nelson, T. H. Computer Lib / Dream Machines.
+初版1974年。Stretchtextの説明（再録PDF、該当節）。<a
+href="https://lo2.org/pdf/people/ted_nelson/computerlib_DM_compressed.pdf#page=90">著作PDF</a></li>
+<li>Nelson, T. H. Transclusion. Project
+Xanadu、公開解説（刊年記載なし）。<a
+href="https://xanadu.com/transclusion/">原典</a></li>
+<li>CERN. The birth of the Web. <a
+href="https://home.cern/science/computing/the-birth-of-the-web">公式史料</a></li>
+<li>Helmond, A. (2015). The Platformization of the Web: Making Web Data
+Platform Ready. Social Media + Society, 1(2). <a
+href="https://doi.org/10.1177/2056305115603080">DOI:
+10.1177/2056305115603080</a></li>
+<li>Wilkinson, M. D., et al. (2016). The FAIR Guiding Principles for
+scientific data management and stewardship. Scientific Data, 3, 160018.
+<a href="https://doi.org/10.1038/sdata.2016.18">DOI:
+10.1038/sdata.2016.18</a></li>
+<li>Schultes, E. (2023). FAIR digital objects for academic publishers.
+Information Services &amp; Use. <a
+href="https://doi.org/10.3233/ISU-230227">DOI:
+10.3233/ISU-230227</a></li>
+<li>Lo, K., et al. (2024). The Semantic Reader Project. Communications
+of the ACM, 67(10). <a href="https://doi.org/10.1145/3659096">DOI:
+10.1145/3659096</a></li>
+<li>Kamińska, A. M. (2025). Tailoring Scientific Knowledge: How
+Generative AI Personalizes Academic Reading Experiences. Publications,
+13(2), 18. <a href="https://doi.org/10.3390/publications13020018">DOI:
+10.3390/publications13020018</a></li>
+<li>Miao, J., et al. (2026). Reimagining research papers as interactive
+and reliable AI agents. Nature, 658, 1272–1280. <a
+href="https://doi.org/10.1038/s41586-026-11044-y">DOI:
+10.1038/s41586-026-11044-y</a></li>
+<li>Wilson, T. D. (2026). Modelling the impact of generative artificial
+intelligence on information behaviour research. Journal of
+Documentation, 82(7), 376–395. <a
+href="https://doi.org/10.1108/JD-03-2026-0150">DOI:
+10.1108/JD-03-2026-0150</a></li>
+</ol>
+<p><strong>観測資料</strong></p>
+<ul>
+<li>A1：新潟総合テレビ・ReHacQのこたつ忘年会の提供字幕（2026年12月29日取得のテキスト記録、全498行）。自動文字起こしを含む。番組URL未確認。</li>
+<li>A2：同番組の提供コメント記録（2026年12月29日取得、全3218行。本文記載の行番号はこのファイルに対応）。公開前の観測資料であり、代表性は未検証。</li>
+<li>A3：モノノミ研究所「ゼロオピニオン」v0.1、2026年12月30日。<a
+href="https://wakamin1972.github.io/research/zero-opinion/">HTML</a> ／
+<a
+href="https://github.com/wakamin1972/wakamin1972.github.io/blob/main/research/zero-opinion/index.html">公開リポジトリのHTML原本</a>（リポジトリのファイル内容を確認）。</li>
+<li>A4：モノノミ研究所の<a
+href="https://note.com/wakamin72/m/mc76cb82f9bcb">noteマガジン</a>（作成者提供のURL。現在の掲載内容・反応数は未確認）。</li>
+<li>A5：2026年12月30日の研究所主宰者と生成AIの対話記録。仮説形成の経緯を示す非公開資料。</li>
+</ul>
+<h2 id="更新履歴">更新履歴</h2>
+<div class="table-scroll" tabindex="0" role="region" aria-label="表（横にスクロールできます）"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>版</th>
+<th>日付</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>v0.1</td>
+<td>2026-12-30</td>
+<td>問題設定、概念定義、初期文献照合、実践事例と反証条件の整理。暫定公開</td>
+</tr>
+</tbody>
+</table></div>
+<p>研究上の位置づけ：対話による仮説形成の記録。体系的文献レビュー、映像原本の検証、定量分析、実験および学術的新規性の確定は今後の課題とする。</p>
+
+</div>
+<nav class="report-nav" aria-label="関連研究資料"><a href="../">研究資料一覧</a> ／ <a href="../zero-opinion/">ゼロオピニオン</a> ／ <a href="../logical-leaps/">論理の飛躍はなぜ起こるのか</a></nav>
+</article></main>
+<footer><span>© 2026 モノノミ研究所</span><span>Research Archive</span></footer>
+</div></body></html>
