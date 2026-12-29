@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="専門分業の接続コストとAIによる問題設定・仮説形成・接続支援を考える暫定研究記録。">
+<link rel="canonical" href="https://wakamin1972.github.io/research/zero-opinion/">
+<title>ゼロオピニオン / Zero Opinion | モノノミ研究所</title>
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../report.css">
+</head>
+<body>
+<div class="page report-page">
+<header><a href="../../">MONONOMI LAB.</a><span>KYOTO, JAPAN</span></header>
+<main>
+<article aria-labelledby="report-title">
+<section class="identity">
+<h1 id="report-title">ゼロオピニオン</h1>
+<p lang="en">Zero Opinion</p>
+<p>v0.1 / 2026-12-30 / 暫定研究記録（体系的文献照合・実証未実施）</p>
+</section>
+<nav class="report-nav" aria-label="研究資料の導線"><a href="../">研究資料一覧</a> ／ <a href="research-v0.1.pdf">PDF</a> ／ <a href="README.md">Markdown原本</a></nav>
+<section class="english-summary" lang="en" aria-labelledby="english-title">
+<h2 id="english-title">Zero Opinion: AI as an Interface Between Individuals and Specialized Services</h2>
+<h3>Abstract</h3>
+<p>This provisional research note proposes Zero Opinion as an AI-assisted process through which individuals articulate problems, organize information, form tentative views and identify appropriate expertise before consulting a professional. It examines how specialized services may shift the costs of navigating their boundaries onto users, and how AI could redistribute those costs. The concept is intended to extend individual problem-setting capacity rather than replace professional judgment. Its originality and empirical validity remain to be investigated.</p>
+<h3>Key concepts</h3>
+<dl><dt>Zero Opinion</dt><dd>A tentative view formed by an individual with AI before professional consultation.</dd><dt>Connection cost</dt><dd>The burden of identifying, classifying and navigating the appropriate specialized service.</dd><dt>Problem-setting capacity</dt><dd>The ability to identify a question, articulate it and seek appropriate verification.</dd></dl>
+<p class="report-meta">Provisional research record | v0.1 | 2026-12-30</p></section>
+<div class="report-body">
+<p>AIによる専門分業の接続と、個人の問題設定権の拡張</p>
+<p>モノノミ研究所 | 2026年12月30日 | v0.1<br />
+暫定研究記録（対話による仮説形成・体系的文献照合／実証未実施）</p>
+<h2 id="1-研究目的と対象">1. 研究目的と対象</h2>
+<p>ゼロオピニオン（Zero
+Opinion）とは、専門家の見解を受け取る前に、個人がAIとの対話を通じて問題を言語化し、情報を整理し、暫定的な見解を形成する行為と暫定的に定義する。</p>
+<p>セカンドオピニオンが専門家の見解を起点とするのに対し、ゼロオピニオンは個人の疑問や違和感を起点とする。専門家の代替ではなく、何を専門家に委ねるべきかを考えるための前工程である。</p>
+<h2 id="2-専門分業に伴う接続コスト">2. 専門分業に伴う接続コスト</h2>
+<p>近代社会は専門分業によって高度化してきた。医療は診療科に、法律は専門分野に、行政は担当部署に、教育は学問領域に分かれている。</p>
+<p>この分業は提供側にとって合理的である一方、利用者の問題は必ずしも専門分野に沿って発生しない。原因が分からないから受診する患者でさえ、入口で診療科の選択を求められることがある。専門知識を持たない利用者が、専門分業を利用するための分類・探索・接続という負担を引き受けている。</p>
+<p>本稿ではこの負担を「接続コスト」と呼ぶ。既存の総合診療、相談窓口などもこの負担を軽減する機能を持つ。</p>
+<h2 id="3-aiによる接続構造の変化">3. AIによる接続構造の変化</h2>
+<p>AIは個人の曖昧な問題を整理し、複数の専門領域を横断して、適切な専門家に接続するための情報へ変換する。専門分業を解消するのではなく、個人と専門領域の間に接続層を設けるという仮説である。</p>
+<figure style="margin:16px 0 24px;"><img src="figures/01-connection.svg"
+alt="図1. 従来の専門分業とゼロオピニオン型の比較" style="display:block;width:100%;height:auto;"><figcaption style="font-size:13px;color:#666;margin-top:8px;">図1. 従来の専門分業とゼロオピニオン型の比較</figcaption></figure>
+<hr />
+<h2 id="4-ゼロオピニオンの具体例">4. ゼロオピニオンの具体例</h2>
+<div class="table-scroll" tabindex="0" role="region" aria-label="表（横にスクロールできます）"><table>
+<thead>
+<tr class="header">
+<th>領域</th>
+<th>個人とAIが担う前工程</th>
+<th>専門家等が担う工程</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>医療</td>
+<td>症状の言語化・疾患仮説・受診先の検討</td>
+<td>診察・検査・診断・治療</td>
+</tr>
+<tr class="even">
+<td>法律</td>
+<td>事実整理・法令調査・論点抽出</td>
+<td>法的助言・代理・訴訟</td>
+</tr>
+<tr class="odd">
+<td>行政</td>
+<td>制度調査・対象要件・窓口の特定</td>
+<td>審査・認定・行政処分</td>
+</tr>
+<tr class="even">
+<td>教育</td>
+<td>学習目的・知識体系・学習計画の構築</td>
+<td>専門的指導・評価・実技</td>
+</tr>
+<tr class="odd">
+<td>金融</td>
+<td>資産状況・選択肢・リスクの整理</td>
+<td>専門的助言・契約手続き</td>
+</tr>
+<tr class="even">
+<td>政治・報道</td>
+<td>公開情報の収集・突合・疑問の抽出</td>
+<td>専門的検証・追加取材</td>
+</tr>
+</tbody>
+</table></div>
+<p>医療の場合、壁打ちによって症状の発生時期、部位、変化や悪化条件を整理し、疾患の候補や受診先を検討することができる。医師に伝える情報の質を高めることは、疾患仮説の正誤とは独立した価値を持つ。</p>
+<p>AIによる疾患仮説は診断ではない。緊急性が疑われる場合には、AIとの対話より医療機関への相談・救急対応を優先する。法律や金融についても、暫定見解を専門的判断と混同しない。</p>
+<figure style="margin:16px 0 24px;"><img src="figures/02-medical.svg"
+alt="図2. 医療における受診前工程の再編" style="display:block;width:100%;height:auto;"><figcaption style="font-size:13px;color:#666;margin-top:8px;">図2. 医療における受診前工程の再編</figcaption></figure>
+<h2 id="5-オピニオン形成の変化">5. オピニオン形成の変化</h2>
+<p>ゼロオピニオンは、ファーストオピニオンの前に置かれる。必要に応じて別の専門家によるセカンドオピニオンを求めることができる。すべての段階を経る必要はない。</p>
+<figure style="margin:16px 0 24px;"><img src="figures/03-opinion.svg"
+alt="図3. ゼロ・ファースト・セカンドオピニオンの関係" style="display:block;width:100%;height:auto;"><figcaption style="font-size:13px;color:#666;margin-top:8px;">図3. ゼロ・ファースト・セカンドオピニオンの関係</figcaption></figure>
+<hr />
+<h2 id="6-専門家の職能の再編成">6. 専門家の職能の再編成</h2>
+<div class="table-scroll" tabindex="0" role="region" aria-label="表（横にスクロールできます）"><table>
+<thead>
+<tr class="header">
+<th>職能</th>
+<th>従来の典型</th>
+<th>普及後の仮説</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>情報収集</td>
+<td>専門家への依存</td>
+<td>個人とAIが部分的に担当</td>
+</tr>
+<tr class="even">
+<td>問題の言語化</td>
+<td>専門家が支援</td>
+<td>相談前から実施</td>
+</tr>
+<tr class="odd">
+<td>暫定的な仮説形成</td>
+<td>専門家が中心</td>
+<td>個人も参加</td>
+</tr>
+<tr class="even">
+<td>仮説の検証</td>
+<td>専門家</td>
+<td>引き続き専門家が重要</td>
+</tr>
+<tr class="odd">
+<td>専門的判断</td>
+<td>専門家</td>
+<td>引き続き専門家が重要</td>
+</tr>
+<tr class="even">
+<td>責任を伴う実行</td>
+<td>有資格者・当事者</td>
+<td>法制度に従い分担</td>
+</tr>
+</tbody>
+</table></div>
+<p>専門家の価値が一律に低下するのではなく、求められる職能の構成が変化する可能性がある。情報を得ることの負担が軽減される一方、情報を検証し、専門的判断を下し、責任を伴う実行を行う能力が重要になる。</p>
+<figure style="margin:16px 0 24px;"><img src="figures/04-cost.svg"
+alt="図4. 接続コストの負担配置の変化" style="display:block;width:100%;height:auto;"><figcaption style="font-size:13px;color:#666;margin-top:8px;">図4. 接続コストの負担配置の変化</figcaption></figure>
+<h2 id="7-観測能力の拡張との関係">7. 観測能力の拡張との関係</h2>
+<p>本稿の出発点は、政治資金収支報告書の突合だった。公開資料が大量に存在しても、照合する工数が大きければ実質的に検証されにくい。ソフトウェアの脆弱性探索にも、観測能力の向上によって従来見つけにくかった問題が顕在化するという類似構造がある。</p>
+<p>対象の変化だけでなく、観測能力の変化にも着目する。これらの個別分野に共通するのは、専門家が問題を発見するのを待つ立場から、自ら問題を発見し、専門家に検証を求められる立場への移行である。</p>
+<figure style="margin:16px 0 24px;"><img src="figures/05-observation.svg"
+alt="図5. 観測能力から問題設定への接続" style="display:block;width:100%;height:auto;"><figcaption style="font-size:13px;color:#666;margin-top:8px;">図5. 観測能力から問題設定への接続</figcaption></figure>
+<hr />
+<h2 id="8-課題と適用限界">8. 課題と適用限界</h2>
+<p>ゼロオピニオンは必ずしも正しい見解を生み出さない。AIの誤情報、確証バイアス、暫定仮説への固執、個人情報の扱い、利用能力の格差などが新たな問題になる。</p>
+<p>特に、利用者の負担を軽減するはずの仕組みが、逆に事前にAIで調べることを要求する社会につながる危険がある。ゼロオピニオンを義務化すれば、専門分業の不都合を再び個人に転嫁しかねない。</p>
+<p>負担の軽減と移転を区別し、専門家への直接相談という選択肢も維持する必要がある。</p>
+<h2 id="9-今後の研究課題">9. 今後の研究課題</h2>
+<ul>
+<li>専門分業による接続コストは社会のどの領域に存在するか。</li>
+<li>AIはその負担を削減するのか、それとも別の場所へ移動させるのか。</li>
+<li>ゼロオピニオンの普及によって専門家の職能はどう変化するか。</li>
+<li>個人の問題設定能力の向上は制度の運用にどう影響するか。</li>
+<li>ゼロオピニオンの利用格差や誤判断をどう扱うか。</li>
+</ul>
+<p>関連概念として行政的負担（Administrative
+Burden）、患者ナビゲーション（Patient
+Navigation）、自己トリアージ（Self-triage）などがある。これらとの関係を体系的に検討し、概念の独自性と有効性を実例によって検証する。</p>
+<h2 id="10-暫定結論">10. 暫定結論</h2>
+<p>専門分業によって社会は高度化した。しかし、専門分業を利用するための負担の一部を個人が引き受けてきた。AIは、その負担の配置を変える可能性を持つ。</p>
+<p>専門家に依存する社会から、専門家を適切に活用できる社会へ。この変化を捉える暫定的な概念がゼロオピニオンである。</p>
+<p><strong>AIによって個人が獲得するのは、専門家になる能力だけではない。専門家に何を委ねるべきかを考える能力でもある。</strong></p>
+<p>研究上の位置づけ：本稿は対話による仮説形成の記録であり、関連する先行研究との体系的な照合、学術的新規性および実証的妥当性の検証は今後の課題とする。</p>
+</div>
+<nav class="report-nav" aria-label="関連研究資料"><a href="../">研究資料一覧</a> ／ <a href="../logical-leaps/">論理の飛躍はなぜ起こるのか</a> ／ <a href="../future-dynamics/">未来生成の力学</a></nav>
+</article>
+</main>
+<footer><span>© 2026 モノノミ研究所</span><span>Research Archive</span></footer>
+</div>
+</body>
+</html>

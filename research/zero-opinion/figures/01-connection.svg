@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 157" role="img" font-family="Noto Sans CJK JP, Hiragino Sans, Yu Gothic, sans-serif">
+<text x="113" y="12" text-anchor="middle" font-size="9.6" font-weight="600" fill="#222">従来の専門分業</text>
+<rect x="54" y="21" width="118" height="23" rx="3" stroke="#777" stroke-width=".7" fill="#fafafa"/>
+<text x="113.0" y="35.38" font-size="9" text-anchor="middle" fill="#222" font-weight="400">個人の抱える問題</text>
+<path d="M113 44 L113 56" stroke="#777" stroke-width=".7" fill="none"/>
+<polyline points="110.91,52.59 113.00,56.00 115.09,52.59" fill="none" stroke="#777" stroke-width=".7"/>
+<rect x="17" y="57" width="192" height="33" rx="3" stroke="#777" stroke-width=".7" fill="#fafafa"/>
+<text x="113.0" y="70.38" font-size="9" text-anchor="middle" fill="#222" font-weight="400">個人が自力で分類・判断</text>
+<text x="113.0" y="82.06" font-size="8" text-anchor="middle" fill="#222" font-weight="400">接続コストを負担</text>
+<path d="M113 90 L113 106" stroke="#777" stroke-width=".7" fill="none"/>
+<path d="M26 106 L200 106" stroke="#777" stroke-width=".7" fill="none"/>
+<path d="M26 106 L26 119" stroke="#777" stroke-width=".7" fill="none"/>
+<polyline points="23.91,115.59 26.00,119.00 28.09,115.59" fill="none" stroke="#777" stroke-width=".7"/>
+<rect x="0" y="120" width="52" height="27" rx="3" stroke="#777" stroke-width=".7" fill="#fafafa"/>
+<text x="26.0" y="136.38" font-size="9" text-anchor="middle" fill="#222" font-weight="400">医療</text>
+<path d="M84 106 L84 119" stroke="#777" stroke-width=".7" fill="none"/>
+<polyline points="81.91,115.59 84.00,119.00 86.09,115.59" fill="none" stroke="#777" stroke-width=".7"/>
+<rect x="58" y="120" width="52" height="27" rx="3" stroke="#777" stroke-width=".7" fill="#fafafa"/>
+<text x="84.0" y="136.38" font-size="9" text-anchor="middle" fill="#222" font-weight="400">法律</text>
+<path d="M142 106 L142 119" stroke="#777" stroke-width=".7" fill="none"/>
+<polyline points="139.91,115.59 142.00,119.00 144.09,115.59" fill="none" stroke="#777" stroke-width=".7"/>
+<rect x="116" y="120" width="52" height="27" rx="3" stroke="#777" stroke-width=".7" fill="#fafafa"/>
+<text x="142.0" y="136.38" font-size="9" text-anchor="middle" fill="#222" font-weight="400">行政</text>
+<path d="M200 106 L200 119" stroke="#777" stroke-width=".7" fill="none"/>
+<polyline points="197.91,115.59 200.00,119.00 202.09,115.59" fill="none" stroke="#777" stroke-width=".7"/>
+<rect x="174" y="120" width="52" height="27" rx="3" stroke="#777" stroke-width=".7" fill="#fafafa"/>
+<text x="200.0" y="136.38" font-size="9" text-anchor="middle" fill="#222" font-weight="400">教育</text>
+<text x="357" y="12" text-anchor="middle" font-size="9.6" font-weight="600" fill="#222">ゼロオピニオン型</text>
+<rect x="298" y="21" width="118" height="23" rx="3" stroke="#777" stroke-width=".7" fill="#fafafa"/>
+<text x="357.0" y="35.38" font-size="9" text-anchor="middle" fill="#222" font-weight="400">個人の抱える問題</text>
+<path d="M357 44 L357 56" stroke="#777" stroke-width=".7" fill="none"/>
+<polyline points="354.91,52.59 357.00,56.00 359.09,52.59" fill="none" stroke="#777" stroke-width=".7"/>
+<rect x="261" y="57" width="192" height="33" rx="3" stroke="#777" stroke-width=".7" fill="#e9e9e9"/>
+<text x="357.0" y="70.38" font-size="9" text-anchor="middle" fill="#222" font-weight="600">個人 × AI</text>
+<text x="357.0" y="82.06" font-size="8" text-anchor="middle" fill="#222" font-weight="400">言語化・仮説形成・接続支援</text>
+<path d="M357 90 L357 106" stroke="#777" stroke-width=".7" fill="none"/>
+<path d="M270 106 L444 106" stroke="#777" stroke-width=".7" fill="none"/>
+<path d="M270 106 L270 119" stroke="#777" stroke-width=".7" fill="none"/>
+<polyline points="267.91,115.59 270.00,119.00 272.09,115.59" fill="none" stroke="#777" stroke-width=".7"/>
+<rect x="244" y="120" width="52" height="27" rx="3" stroke="#777" stroke-width=".7" fill="#fafafa"/>
+<text x="270.0" y="136.38" font-size="9" text-anchor="middle" fill="#222" font-weight="400">医療</text>
+<path d="M328 106 L328 119" stroke="#777" stroke-width=".7" fill="none"/>
+<polyline points="325.91,115.59 328.00,119.00 330.09,115.59" fill="none" stroke="#777" stroke-width=".7"/>
+<rect x="302" y="120" width="52" height="27" rx="3" stroke="#777" stroke-width=".7" fill="#fafafa"/>
+<text x="328.0" y="136.38" font-size="9" text-anchor="middle" fill="#222" font-weight="400">法律</text>
+<path d="M386 106 L386 119" stroke="#777" stroke-width=".7" fill="none"/>
+<polyline points="383.91,115.59 386.00,119.00 388.09,115.59" fill="none" stroke="#777" stroke-width=".7"/>
+<rect x="360" y="120" width="52" height="27" rx="3" stroke="#777" stroke-width=".7" fill="#fafafa"/>
+<text x="386.0" y="136.38" font-size="9" text-anchor="middle" fill="#222" font-weight="400">行政</text>
+<path d="M444 106 L444 119" stroke="#777" stroke-width=".7" fill="none"/>
+<polyline points="441.91,115.59 444.00,119.00 446.09,115.59" fill="none" stroke="#777" stroke-width=".7"/>
+<rect x="418" y="120" width="52" height="27" rx="3" stroke="#777" stroke-width=".7" fill="#fafafa"/>
+<text x="444.0" y="136.38" font-size="9" text-anchor="middle" fill="#222" font-weight="400">教育</text>
+<path d="M235 0 L235 151" stroke="#777" stroke-width=".7" fill="none"/>
+</svg>

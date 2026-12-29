@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 66" role="img" font-family="Noto Sans CJK JP, Hiragino Sans, Yu Gothic, sans-serif">
+<rect x="0" y="7" width="150" height="47" rx="3" stroke="#777" stroke-width=".7" fill="#e9e9e9"/>
+<text x="75.0" y="27.38" font-size="9" text-anchor="middle" fill="#222" font-weight="600">ゼロオピニオン</text>
+<text x="75.0" y="39.06" font-size="8" text-anchor="middle" fill="#222" font-weight="400">個人 × AI：暫定見解</text>
+<path d="M150 30 L160 30" stroke="#777" stroke-width=".7" fill="none"/>
+<polyline points="156.59,32.09 160.00,30.00 156.59,27.91" fill="none" stroke="#777" stroke-width=".7"/>
+<rect x="160" y="7" width="150" height="47" rx="3" stroke="#777" stroke-width=".7" fill="#fafafa"/>
+<text x="235.0" y="27.38" font-size="9" text-anchor="middle" fill="#222" font-weight="400">ファーストオピニオン</text>
+<text x="235.0" y="39.06" font-size="8" text-anchor="middle" fill="#222" font-weight="400">専門家：専門的見解</text>
+<path d="M310 30 L320 30" stroke="#777" stroke-width=".7" fill="none"/>
+<polyline points="316.59,32.09 320.00,30.00 316.59,27.91" fill="none" stroke="#777" stroke-width=".7"/>
+<rect x="320" y="7" width="150" height="47" rx="3" stroke="#777" stroke-width=".7" fill="#fafafa"/>
+<text x="395.0" y="27.38" font-size="9" text-anchor="middle" fill="#222" font-weight="400">セカンドオピニオン</text>
+<text x="395.0" y="39.06" font-size="8" text-anchor="middle" fill="#222" font-weight="400">別の専門家：独立した見解</text>
+</svg>

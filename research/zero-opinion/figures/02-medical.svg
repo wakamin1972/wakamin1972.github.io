@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 65" role="img" font-family="Noto Sans CJK JP, Hiragino Sans, Yu Gothic, sans-serif">
+<rect x="0" y="7" width="110" height="47" rx="3" stroke="#777" stroke-width=".7" fill="#e9e9e9"/>
+<text x="55.0" y="27.38" font-size="9" text-anchor="middle" fill="#222" font-weight="600">症状の言語化</text>
+<text x="55.0" y="39.06" font-size="8" text-anchor="middle" fill="#222" font-weight="400">経緯・部位・変化</text>
+<path d="M110 30 L120 30" stroke="#777" stroke-width=".7" fill="none"/>
+<polyline points="116.59,32.09 120.00,30.00 116.59,27.91" fill="none" stroke="#777" stroke-width=".7"/>
+<rect x="120" y="7" width="110" height="47" rx="3" stroke="#777" stroke-width=".7" fill="#e9e9e9"/>
+<text x="175.0" y="27.38" font-size="9" text-anchor="middle" fill="#222" font-weight="600">疾患仮説</text>
+<text x="175.0" y="39.06" font-size="8" text-anchor="middle" fill="#222" font-weight="400">候補・未確認情報</text>
+<path d="M230 30 L240 30" stroke="#777" stroke-width=".7" fill="none"/>
+<polyline points="236.59,32.09 240.00,30.00 236.59,27.91" fill="none" stroke="#777" stroke-width=".7"/>
+<rect x="240" y="7" width="110" height="47" rx="3" stroke="#777" stroke-width=".7" fill="#e9e9e9"/>
+<text x="295.0" y="27.38" font-size="9" text-anchor="middle" fill="#222" font-weight="600">受診先の検討</text>
+<text x="295.0" y="39.06" font-size="8" text-anchor="middle" fill="#222" font-weight="400">診療科・緊急度</text>
+<path d="M350 30 L360 30" stroke="#777" stroke-width=".7" fill="none"/>
+<polyline points="356.59,32.09 360.00,30.00 356.59,27.91" fill="none" stroke="#777" stroke-width=".7"/>
+<rect x="360" y="7" width="110" height="47" rx="3" stroke="#777" stroke-width=".7" fill="#fafafa"/>
+<text x="415.0" y="27.38" font-size="9" text-anchor="middle" fill="#222" font-weight="400">専門家の診断</text>
+<text x="415.0" y="39.06" font-size="8" text-anchor="middle" fill="#222" font-weight="400">診察・検査・判断</text>
+</svg>
