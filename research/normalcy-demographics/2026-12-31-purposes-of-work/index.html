@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="内閣府の2019年・2021年の世論調査をもとに、働く目的の年齢別構成と社会構造への波及仮説を考察する。">
+<title>当たり前の人口動態：働く目的 v0.2 / The Demographics of Taken-for-Granted Norms: Purposes of Work across Age Groups | モノノミ研究所</title>
+<link rel="canonical" href="https://wakamin1972.github.io/research/normalcy-demographics/2026-12-31-purposes-of-work/"><style>* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #fff;
+  color: #222;
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+.page { max-width: 720px; margin: 0 auto; padding: 28px 24px; }
+header, footer { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; font-size: 12px; color: #666; }
+header span:first-child { color: #333; font-weight: 600; letter-spacing: .08em; }
+.identity { padding: 48px 0 28px; }
+h1 { margin: 0; font-size: clamp(28px, 5vw, 38px); line-height: 1.4; font-weight: 600; }
+.identity p { margin: 6px 0 0; color: #666; font-size: 14px; }
+.statement { border-top: 1px solid #ddd; padding: 24px 0; }
+h2 { margin: 0 0 20px; font-size: clamp(18px, 4vw, 23px); font-weight: 600; line-height: 1.65; }
+.statement p { margin: 0 0 14px; color: #555; font-size: 15px; }
+.statement p:last-child { margin-bottom: 0; }
+footer { border-top: 1px solid #ddd; padding-top: 16px; }
+@media (max-width: 480px) {
+  .page { padding: 20px; }
+  .identity { padding: 32px 0 22px; }
+  .statement { padding: 20px 0; }
+}
+
+/* Home page illustration: preserve the original framing on larger screens. */
+.home-hero { margin: 16px 0 0; aspect-ratio: 3 / 1; overflow: hidden; }
+.home-hero img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: right center; }
+.home-hero + .identity { padding-top: 24px; }
+@media (max-width: 480px) {
+  .home-hero { aspect-ratio: 16 / 9; }
+}
+
+/* Research documents: additive styles; the site-wide style.css stays unchanged. */
+.report-page { max-width: 820px; }
+.report-page a { color: inherit; text-underline-offset: .18em; }
+.report-page header a { font-weight: 600; letter-spacing: .08em; }
+.report-nav { border-top: 1px solid #ddd; padding: 14px 0; font-size: 14px; }
+.report-meta { color: #666; font-size: 13px; }
+.english-summary { border-block: 1px solid #ddd; padding: 24px 0; }
+.english-summary h2 { margin-bottom: 12px; }
+.english-summary h3 { margin: 18px 0 6px; font-size: 16px; }
+.english-summary p { margin: 0 0 14px; }
+.english-summary dt { font-weight: 600; }
+.english-summary dd { margin: 0 0 10px; }
+.report-body { padding: 22px 0; }
+.report-body h2 { margin: 34px 0 12px; }
+.report-body h3 { margin: 24px 0 10px; font-size: 18px; }
+.report-body p { margin: 0 0 15px; }
+.report-body li { margin-bottom: 6px; }
+.report-body hr { border: 0; border-top: 1px solid #ddd; margin: 30px 0; }
+.report-body .table-scroll { max-width: 100%; overflow-x: auto; margin: 16px 0 24px; }
+.report-body table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.report-body th, .report-body td { text-align: left; vertical-align: top; border-bottom: 1px solid #ddd; padding: 9px 10px; }
+.report-body th { background: #f5f5f5; font-weight: 600; }
+.report-body table:has(th:nth-child(4)) { min-width: 680px; }
+.report-body [id] { scroll-margin-top: 18px; }
+.report-page :focus-visible { outline: 2px solid #444; outline-offset: 3px; }
+@media (max-width: 480px) {
+  .report-body table { font-size: 13px; }
+  .report-body th, .report-body td { padding: 8px 6px; }
+}
+
+
+body {font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", "Noto Sans CJK JP", Meiryo, sans-serif;}
+.report-body blockquote {margin: 12px 0 22px; padding: 12px 16px; border-left: 3px solid #777; background: #f5f5f5;}
+.report-body blockquote p {margin:0;}
+.report-body table td:first-child {font-weight:500;}
+.report-body li[id^=R] {margin-bottom:11px;}
+@page {size:A4; margin:17mm 18mm 17mm;}
+@media print {
+ body {font-size:10pt; line-height:1.62; color:#222; }
+ .page.report-page {max-width:none; padding:0;}
+ header,footer {font-size:8pt;}
+ .identity {padding:11mm 0 5mm;}
+ h1 {font-size:24pt;}
+ .identity p {font-size:10pt;}
+ .report-nav {display:none;}
+ .report-body {padding:2mm 0;}
+ .report-body h2, .english-summary h2 {font-size:15pt; margin:6mm 0 2.5mm; break-after:avoid;}
+ .report-body h3 {font-size:11.5pt; margin:4mm 0 2mm; break-after:avoid;}
+ .report-body p {margin:0 0 3mm; orphans:3; widows:3;}
+ .report-body .table-scroll {margin:2.5mm 0 4mm; overflow:visible;}
+ .report-body table {font-size:9pt; min-width:0!important; table-layout:fixed;}
+ .report-body td,.report-body th {padding:1.7mm 2mm;}
+ tr {break-inside:avoid;}
+ thead {display:table-header-group;}
+ blockquote {break-inside:avoid;}
+ li {break-inside:avoid;}
+ .english-summary {padding:4mm 0;}
+ a {text-decoration:none;}
+ .report-body a {text-decoration:underline;}
+}
+.model-diagram{margin:10px 0 22px; border:1px solid #ddd; padding:10px; break-inside:avoid;} .model-diagram svg{display:block; max-width:100%; height:auto; font-family:inherit;} @media screen and (max-width:540px){.model-diagram{overflow-x:auto;} .model-diagram svg{min-width:480px;max-width:none;}} @media print {.model-diagram{margin:2mm 0 4mm; padding:2mm;}} 
+.report-body img {display:block;width:100%;height:auto;max-width:100%;margin:0 auto;}
+.report-body figure {margin:16px 0;break-inside:avoid;}
+.report-body figcaption {color:#555;font-size:13px;}
+.report-body img[src^="figures/"] {break-inside:avoid;}
+.report-body table:has(th:nth-child(8)) th:nth-child(1) {width:14%}
+.report-body table:has(th:nth-child(8)) th:nth-child(2) {width:7%}
+.report-body table:has(th:nth-child(8)) th:nth-child(8) {width:24%}
+@media print {
+ .report-body table:has(th:nth-child(8)) {font-size:8.4pt}
+ .report-body table:has(th:nth-child(8)) td,.report-body table:has(th:nth-child(8)) th {padding:1.5mm 1.2mm}
+ .report-body img[src^="figures/"] {max-height:115mm;object-fit:contain}
+ .report-body img+figcaption {font-size:8.5pt}
+ .report-body p:has(img) {break-inside:avoid}
+}
+</style></head>
+<body><div class="page report-page"><header><a href="../../../">MONONOMI LAB.</a><span>KYOTO, JAPAN</span></header>
+<main><article aria-labelledby="report-title"><section class="identity">
+<h1 id="report-title">当たり前の人口動態：働く目的 v0.2</h1>
+<p>収入・社会的役割・能力発揮・生きがいと人口構成</p>
+<p lang="en"><strong>The Demographics of Taken-for-Granted Norms: Purposes of Work across Age Groups</strong></p>
+<p>モノノミ研究所 | 2026年12月31日 | v0.2<br>暫定研究記録（探索的観測・実証未実施）<br>当たり前の人口動態｜第1号</p></section>
+<nav class="report-nav" aria-label="研究資料の導線"><a href="../../">研究資料一覧</a> ／ <a href="../">シリーズ一覧</a> ／ <a href="research-v0.2.pdf">PDF</a> ／ <a href="README.md">Markdown原本</a> ／ <a href="#abstract" lang="en">English summary</a></nav>
+<div class="report-body"><h2 id="概要">概要</h2>
+<p>内閣府の国民生活に関する世論調査から、働く目的の年齢別分布を観測した。2021年調査では18～59歳の各層で収入が7割を超える一方、70歳以上では収入と生きがいの差が小さい。2019年調査にも年齢別の構成差が見られるが、調査方法が異なるため単純な経年比較は行わない。働く人の年齢構成や生活条件が変われば、雇用が満たすべき目的の組み合わせも変わり得る。ただし、人口構成の実測やコーホート効果の識別、雇用への波及の検証は行っていない。</p>
+<p><strong>キーワード：</strong> 働く目的、年齢差、世代交代、雇用、人口構成、コーホート効果</p>
+<h2 id="1-研究目的テーマ選定理由">1. 研究目的・テーマ選定理由</h2>
+<p>世代による当たり前の差が、人口構成の変化を通じて社会構造・産業構造・制度・慣習にどう波及し得るかを考える。今回は働く目的を対象とする。仕事の目的が異なれば、同じ雇用機会でも評価する条件が異なる可能性があり、企業と生活者の関係を観測する入口となる。目的の選択は働くことの必要・不要を直接測る設問ではない。</p>
+<h2 id="2-調査方法と対象範囲">2. 調査方法と対象範囲</h2>
+<p>公開Web検索3検索語で内閣府の同名調査を探索し、公開PDF本文の設問・年齢別集計・調査概要を確認した。分析対象は2019年6月と2021年9月の日本国籍を有する18歳以上。就業者限定の調査ではない。新しい調査のページは本文に到達できず、2025年速報PDFには今回確認できる年齢別内訳がなかったため採用しない。PDFのテキスト抽出で原資料を照合し、画像表示は取得できなかった。</p>
+<ul>
+<li><p>2021年：内閣府政府広報室、9月16日～10月24日、対象3,000人、有効回収1,895人（63.2%）、郵送法。<a href="https://survey.gov-online.go.jp/r03/r03-life/gairyaku.pdf#page=1">調査概要（PDF冒頭）</a></p></li>
+<li><p>2019年：同主体、6月13日～30日、対象10,000人、有効回収5,492人（54.9%）、調査員による個別面接聴取。<a href="https://survey.gov-online.go.jp/r01/r01-life/gairyaku.pdf#page=1">調査概要（PDF冒頭）</a></p></li>
+</ul>
+<h2 id="3-観測データと出典">3. 観測データと出典</h2>
+<p>両年とも働く目的を一つ選ぶ設問（2021年「問17」、2019年「問15」）。表の回答ラベルは原選択肢の短縮表記で、順にお金を得る、社会の一員として務めを果たす、才能・能力を発揮する、生きがいを見つける目的。割合は各行の該当者数を分母とする百分率（%）、丸めにより合計が100にならないことがある。欠測区分は原資料どおり分けた。</p>
+<h3 id="31-2021年9月郵送調査">3.1 2021年9月：郵送調査</h3>
+<div class="table-scroll" role="region" aria-label="観測データ表" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>年齢層</th>
+<th style="text-align: right;">n</th>
+<th style="text-align: right;">収入</th>
+<th style="text-align: right;">社会的務め</th>
+<th style="text-align: right;">能力発揮</th>
+<th style="text-align: right;">生きがい</th>
+<th style="text-align: right;">無回答</th>
+<th>原資料・根拠</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>総数</td>
+<td style="text-align: right;">1895</td>
+<td style="text-align: right;">61.1</td>
+<td style="text-align: right;">12.1</td>
+<td style="text-align: right;">7.2</td>
+<td style="text-align: right;">13.9</td>
+<td style="text-align: right;">5.8</td>
+<td><a href="https://survey.gov-online.go.jp/r03/r03-life/gairyaku.pdf#page=46">2021 p.45 問17・総数</a></td>
+</tr>
+<tr class="even">
+<td>18～29歳</td>
+<td style="text-align: right;">203</td>
+<td style="text-align: right;">75.4</td>
+<td style="text-align: right;">4.9</td>
+<td style="text-align: right;">7.9</td>
+<td style="text-align: right;">9.4</td>
+<td style="text-align: right;">2.5</td>
+<td><a href="https://survey.gov-online.go.jp/r03/r03-life/gairyaku.pdf#page=46">2021 p.45 問17・18～29歳</a></td>
+</tr>
+<tr class="odd">
+<td>30～39歳</td>
+<td style="text-align: right;">209</td>
+<td style="text-align: right;">73.7</td>
+<td style="text-align: right;">11.5</td>
+<td style="text-align: right;">7.7</td>
+<td style="text-align: right;">3.8</td>
+<td style="text-align: right;">3.3</td>
+<td><a href="https://survey.gov-online.go.jp/r03/r03-life/gairyaku.pdf#page=46">2021 p.45 問17・30～39歳</a></td>
+</tr>
+<tr class="even">
+<td>40～49歳</td>
+<td style="text-align: right;">306</td>
+<td style="text-align: right;">75.8</td>
+<td style="text-align: right;">10.5</td>
+<td style="text-align: right;">7.2</td>
+<td style="text-align: right;">5.9</td>
+<td style="text-align: right;">0.7</td>
+<td><a href="https://survey.gov-online.go.jp/r03/r03-life/gairyaku.pdf#page=46">2021 p.45 問17・40～49歳</a></td>
+</tr>
+<tr class="odd">
+<td>50～59歳</td>
+<td style="text-align: right;">333</td>
+<td style="text-align: right;">73.9</td>
+<td style="text-align: right;">12.6</td>
+<td style="text-align: right;">3.9</td>
+<td style="text-align: right;">7.8</td>
+<td style="text-align: right;">1.8</td>
+<td><a href="https://survey.gov-online.go.jp/r03/r03-life/gairyaku.pdf#page=46">2021 p.45 問17・50～59歳</a></td>
+</tr>
+<tr class="even">
+<td>60～69歳</td>
+<td style="text-align: right;">312</td>
+<td style="text-align: right;">59.3</td>
+<td style="text-align: right;">10.9</td>
+<td style="text-align: right;">9.9</td>
+<td style="text-align: right;">15.4</td>
+<td style="text-align: right;">4.5</td>
+<td><a href="https://survey.gov-online.go.jp/r03/r03-life/gairyaku.pdf#page=46">2021 p.45 問17・60～69歳</a></td>
+</tr>
+<tr class="odd">
+<td>70歳以上</td>
+<td style="text-align: right;">532</td>
+<td style="text-align: right;">35.2</td>
+<td style="text-align: right;">16.4</td>
+<td style="text-align: right;">7.1</td>
+<td style="text-align: right;">27.1</td>
+<td style="text-align: right;">14.3</td>
+<td><a href="https://survey.gov-online.go.jp/r03/r03-life/gairyaku.pdf#page=46">2021 p.45 問17・70歳以上</a></td>
+</tr>
+</tbody>
+</table></div>
+<p><img src="figures/work-purposes-age-2021.png" alt="図1. 働く目的の年齢層別構成（2021年、観測事実）" /></p>
+<p><strong>図1（観測事実）：</strong> 2021年の年齢層別回答構成。数値は丸め前の推計ではなく、原資料の公表値。欠測も表示し、2019年との単純な年次比較や世代効果の推定は行わない。出典：<a href="https://survey.gov-online.go.jp/r03/r03-life/gairyaku.pdf#page=46">内閣府 令和3年9月調査 概略版 p.45 問17 年齢別集計</a>。</p>
+<h3 id="32-2019年6月面接調査参考">3.2 2019年6月：面接調査（参考）</h3>
+<div class="table-scroll" role="region" aria-label="観測データ表" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>年齢層</th>
+<th style="text-align: right;">n</th>
+<th style="text-align: right;">収入</th>
+<th style="text-align: right;">社会的務め</th>
+<th style="text-align: right;">能力発揮</th>
+<th style="text-align: right;">生きがい</th>
+<th style="text-align: right;">わからない</th>
+<th>原資料・根拠</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>総数</td>
+<td style="text-align: right;">5492</td>
+<td style="text-align: right;">56.4</td>
+<td style="text-align: right;">14.5</td>
+<td style="text-align: right;">7.9</td>
+<td style="text-align: right;">17.0</td>
+<td style="text-align: right;">4.2</td>
+<td><a href="https://survey.gov-online.go.jp/r01/r01-life/gairyaku.pdf#page=24">2019 p.23 問15・総数</a></td>
+</tr>
+<tr class="even">
+<td>18～29歳</td>
+<td style="text-align: right;">416</td>
+<td style="text-align: right;">65.1</td>
+<td style="text-align: right;">10.8</td>
+<td style="text-align: right;">13.0</td>
+<td style="text-align: right;">10.6</td>
+<td style="text-align: right;">0.5</td>
+<td><a href="https://survey.gov-online.go.jp/r01/r01-life/gairyaku.pdf#page=24">2019 p.23 問15・18～29歳</a></td>
+</tr>
+<tr class="odd">
+<td>30～39歳</td>
+<td style="text-align: right;">665</td>
+<td style="text-align: right;">72.2</td>
+<td style="text-align: right;">10.8</td>
+<td style="text-align: right;">8.0</td>
+<td style="text-align: right;">8.7</td>
+<td style="text-align: right;">0.3</td>
+<td><a href="https://survey.gov-online.go.jp/r01/r01-life/gairyaku.pdf#page=24">2019 p.23 問15・30～39歳</a></td>
+</tr>
+<tr class="even">
+<td>40～49歳</td>
+<td style="text-align: right;">939</td>
+<td style="text-align: right;">70.6</td>
+<td style="text-align: right;">12.9</td>
+<td style="text-align: right;">6.6</td>
+<td style="text-align: right;">9.5</td>
+<td style="text-align: right;">0.4</td>
+<td><a href="https://survey.gov-online.go.jp/r01/r01-life/gairyaku.pdf#page=24">2019 p.23 問15・40～49歳</a></td>
+</tr>
+<tr class="odd">
+<td>50～59歳</td>
+<td style="text-align: right;">919</td>
+<td style="text-align: right;">62.9</td>
+<td style="text-align: right;">14.6</td>
+<td style="text-align: right;">6.1</td>
+<td style="text-align: right;">14.5</td>
+<td style="text-align: right;">2.0</td>
+<td><a href="https://survey.gov-online.go.jp/r01/r01-life/gairyaku.pdf#page=24">2019 p.23 問15・50～59歳</a></td>
+</tr>
+<tr class="even">
+<td>60～69歳</td>
+<td style="text-align: right;">1036</td>
+<td style="text-align: right;">52.0</td>
+<td style="text-align: right;">16.4</td>
+<td style="text-align: right;">8.9</td>
+<td style="text-align: right;">19.2</td>
+<td style="text-align: right;">3.5</td>
+<td><a href="https://survey.gov-online.go.jp/r01/r01-life/gairyaku.pdf#page=24">2019 p.23 問15・60～69歳</a></td>
+</tr>
+<tr class="odd">
+<td>70歳以上</td>
+<td style="text-align: right;">1517</td>
+<td style="text-align: right;">37.3</td>
+<td style="text-align: right;">16.7</td>
+<td style="text-align: right;">7.6</td>
+<td style="text-align: right;">27.2</td>
+<td style="text-align: right;">11.2</td>
+<td><a href="https://survey.gov-online.go.jp/r01/r01-life/gairyaku.pdf#page=24">2019 p.23 問15・70歳以上</a></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>比較上の注意：</strong> 内閣府は面接聴取から郵送法への変更により、2019年以前と2021年との単純比較を行わないとしている。<a href="https://survey.gov-online.go.jp/r03/r03-life/gairyaku.pdf#page=47">2021年概略版・調査概要「その他」およびp.46注</a>。本稿も年次間の増減幅を計算せず、各調査内の年齢差を読む。</p>
+<h2 id="4-評価解釈">4. 評価・解釈</h2>
+<p><strong>観測事実：</strong> 2021年の18～59歳の各層で収入を選ぶ割合は73.7～75.8%。70歳以上は35.2%、生きがいは27.1%で、収入はなお最多だが目的別の構成が異なる。70歳以上では無回答も14.3%と多い。<a href="https://survey.gov-online.go.jp/r03/r03-life/gairyaku.pdf#page=46">2021年 p.45 問17・各年齢行</a>。2019年の各層内でも、70歳以上は若年・中年層に比べ収入の比率が低く、生きがいの比率が高い。<a href="https://survey.gov-online.go.jp/r01/r01-life/gairyaku.pdf#page=24">2019年 p.23 問15・各年齢行</a>。</p>
+<p><strong>解釈：</strong> 働く行為は共通していても、そこに期待する役割は年齢層で同一ではない。ただし、収入を選ばなかった人が収入を不要と考えているわけではない。一つしか回答できないため、複数の動機の併存や実際の労働行動は不明である。退職、年金、扶養、健康などの生活条件の差も考えられ、世代固有の価値観と断定できない。</p>
+<h2 id="5-社会構造への波及仮説">5. 社会構造への波及仮説</h2>
+<p><strong>仮説H1（人口構成）</strong>：もし年齢別の目的の差が将来も維持され、就労可能な高齢者の構成比や参加が変化するなら、収益以外の役割・技能活用・働きがいを満たす就労形態への需要が変わり得る。短時間勤務、地域活動、有償の専門職能提供など、時間や責任の設計が異なる仕組みが選ばれる可能性がある。ただし雇用形態の選択に関する実測はない。</p>
+<p><strong>代替説明・条件：</strong> 物価や年金の実質価値が変われば、同じ高齢層でも収入目的の比率が変化し得る。健康・介護、職務供給や地域差で実際の選択も制約される。人口の高齢化のみから特定の産業需要や賃金への影響を予測することはできない。</p>
+<h2 id="6-新たな気づき">6. 新たな気づき</h2>
+<p>人口動態で観測すべきは職業別人口だけでなく、何を満たすための仕事なのかという目的の分布でもある。目的が異なる人に一つの雇用条件を適用すると、採用や役割の適合が悪くなる可能性がある。一方、収入重視と生きがい重視は必ずしも排他的ではない。単一回答で捉えた優先順位と、同時に求める条件を分けて次回観測したい。</p>
+<h2 id="7-観測上の限界">7. 観測上の限界</h2>
+<ul>
+<li><p>年齢効果：ライフステージや就業状態の影響が候補だが未検証。</p></li>
+<li><p>時代効果：2019年と2021年の社会経済条件やコロナ禍の違いを分離していない。回答方法も異なる。</p></li>
+<li><p>コーホート効果：同一出生集団の追跡ではない。年齢・調査年・出生年が連動するため、今回の二つの横断調査で識別できない。</p></li>
+<li><p>非就業者を含む。非回答や標本構成の違いもあり、年齢別人口推計・個票分析・有意差検定は未実施。直近年の年齢別データが未取得のため現時点の比率を示さない。世代交代の効果量を推計しない。</p></li>
+</ul>
+<h2 id="8-次に考えたい問い">8. 次に考えたい問い</h2>
+<ol type="1">
+<li><p>同年齢層で調査方法が等しい複数時点を比較すると、働く目的の年齢別分布はどの程度安定しているか。</p></li>
+<li><p>年齢ではなく所得源・就業状況・資産・扶養負担で分類すると、目的の違いはどう見えるか。</p></li>
+<li><p>目的の異なる生活者が増減したとき、企業の職務設計や地域活動はどのような条件なら適応できるか。</p></li>
+</ol>
+<h2 id="参考文献観測資料">参考文献・観測資料</h2>
+<ul>
+<li><p>内閣府政府広報室（2022年1月）『国民生活に関する世論調査（令和3年9月調査）概略版』。<a href="https://survey.gov-online.go.jp/r03/r03-life/gairyaku.pdf#page=1">調査概要</a>・<a href="https://survey.gov-online.go.jp/r03/r03-life/gairyaku.pdf#page=46">p.45 問17</a>・<a href="https://survey.gov-online.go.jp/r03/r03-life/gairyaku.pdf#page=47">p.46 時系列注記</a>。</p></li>
+<li><p>内閣府政府広報室（2019年8月）『国民生活に関する世論調査（令和元年6月調査）の概要』。<a href="https://survey.gov-online.go.jp/r01/r01-life/gairyaku.pdf#page=1">調査概要</a>・<a href="https://survey.gov-online.go.jp/r01/r01-life/gairyaku.pdf#page=24">p.23 問15</a>。</p></li>
+<li><p>両資料確認日：2026-12-31。調査結果の一部集計を転記・整理。検索結果のみの数値は正式採用していない。</p></li>
+</ul>
+<h2 id="abstract" lang="en">Abstract</h2>
+<p>This exploratory note examines age-group differences in stated purposes of work using the Japanese Cabinet Office's 2019 and 2021 Public Opinion Surveys on the Life of the People. Income was the leading response among all age groups in the 2021 survey, but older respondents had a different distribution of motives. The two surveys used different collection methods, so their numerical differences cannot be interpreted as temporal change. The note considers how age composition and changing life circumstances might influence employment arrangements. It does not identify cohort effects, measure demographic change, or demonstrate causal effects on the labor market.</p>
+<p><strong>Keywords:</strong> Purposes of work; age differences; demographic change; employment; cohort effects.</p>
+<h2 id="更新履歴">更新履歴</h2>
+<div class="table-scroll" role="region" aria-label="観測データ表" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>版</th>
+<th>日付</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>v0.1</td>
+<td>2026-12-31</td>
+<td>年齢別観測データの原資料確認、調査方法差の明示、波及仮説と問いの整理。試作初稿。</td>
+</tr>
+<tr class="even">
+<td>v0.2</td>
+<td>2026-12-31</td>
+<td>図1を追加、出典・本文との整合を確認。Abstractを参考資料の後・更新履歴の前へ移動。研究データ・解釈は変更なし。</td>
+</tr>
+<tr class="odd">
+<td>v0.2（承認記録）</td>
+<td>2026-12-31</td>
+<td>研究レポートv0.2承認。研究内容・図版は変更なし。</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</article><nav class="report-nav" aria-label="研究一覧へ戻る"><a href="../">シリーズ一覧へ</a> ／ <a href="../../">研究資料一覧へ</a></nav></main>
+<footer><span>© 2026 モノノミ研究所</span><span>Research Archive</span></footer></div></body></html>
