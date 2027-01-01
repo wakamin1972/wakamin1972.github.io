@@ -1,0 +1,30 @@
+/* DAILY BRIEF header extension – candidate v0.1 */
+header.daily-head { align-items:center; gap:8px; white-space:nowrap; }
+header.daily-head > .daily-head-left { color:#333; font-weight:600; letter-spacing:.08em; text-decoration:none; }
+header.daily-head .head-right { display:flex; align-items:center; gap:10px; margin-left:auto; }
+header.daily-head .daily-location { color:#666; font-weight:400; letter-spacing:normal; }
+header.daily-head .daily-button { border:1px solid #999; color:#333; text-decoration:none; padding:3px 7px; font-size:11px; letter-spacing:.04em; font-weight:600; line-height:1.5; }
+header.daily-head .daily-button:hover, header.daily-head .daily-button:focus-visible {background:#f4f4f4; outline-offset:3px;}
+@media (max-width:480px) {
+ header.daily-head { gap:5px; font-size:11px; }
+ header.daily-head .head-right { gap:6px; }
+ header.daily-head .daily-button { font-size:10px; padding:3px 5px; letter-spacing:0; }
+}
+@media (max-width:360px) {
+ header.daily-head {font-size:10px;}
+ header.daily-head .head-right {gap:4px;}
+ header.daily-head .daily-button {font-size:9px;padding:3px 4px;}
+}
+.daily-issue .identity {padding:40px 0 25px;}
+.daily-issue h1 {font-size:clamp(29px,6vw,44px);letter-spacing:.04em;}
+.daily-issue .issue-date {font-size:14px;color:#666;}
+.daily-issue .issue-links {font-size:13px;color:#555;margin:12px 0 0;}
+.daily-issue a {color:inherit;text-underline-offset:3px;}
+.daily-issue .brief-section-title {border-top:1px solid #bbb;padding-top:21px;margin:0 0 6px;font-size:19px;}
+.daily-issue article {border-bottom:1px solid #ddd;padding:19px 0 18px;}
+.daily-issue article h2 {font-size:clamp(17px,4vw,21px);line-height:1.55;margin:0 0 4px;color:#222;}
+.daily-issue .brief-meta {font-size:12px;color:#666;margin:0 0 8px;line-height:1.6;}
+.daily-issue article .brief-desc {font-size:15px;line-height:1.8;color:#444;margin:0 0 7px;}
+.daily-issue .source-link {font-size:13px;margin:0;}
+.daily-issue .archive {padding:24px 0;}
+@media (max-width:480px) {.daily-issue .identity{padding:27px 0 19px;} .daily-issue article{padding:16px 0;} .daily-issue .brief-section-title{font-size:17px;} .daily-issue article .brief-desc{font-size:14px;}}
