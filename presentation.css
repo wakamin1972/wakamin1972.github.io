@@ -1,0 +1,20 @@
+/* MONONOMI LAB. 共通公開仕様 v0.2 | 2027-01-02 */
+.contact-footer,.contact-inline,.contact-button,.presentation-editions a{
+ color:inherit; text-underline-offset:3px; overflow-wrap:anywhere;
+}
+footer{flex-wrap:wrap;gap:8px 12px}
+.contact-inline-wrap{margin:0 0 14px!important;font-size:13px!important;color:#555!important}
+.contact-inline{display:inline-flex;align-items:center;min-height:24px;font-size:13px;color:#555}
+.contact-cta{border-top:1px solid #ddd;padding:24px 0;margin:0;color:#333}
+.contact-cta h2{font-size:18px;margin:0 0 9px;line-height:1.5}
+.contact-cta p{font-size:14px;color:#555;margin:0 0 12px}
+.contact-button{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border:1px solid #666;font-size:14px;background:#fff;text-decoration:none}
+.contact-button:hover{text-decoration:underline}
+.contact-footer:focus-visible,.contact-inline:focus-visible,.contact-button:focus-visible{outline:2px solid #333;outline-offset:3px}
+.presentation-summary{border-top:1px solid #ddd;padding:24px 0}
+.presentation-summary h2{margin:0 0 14px;font-size:20px}
+.presentation-summary>p{font-size:15px;line-height:1.85;margin:0 0 12px}
+.presentation-note,.presentation-editions{font-size:13px!important;color:#666!important}
+.research-top-result{font-size:14px;color:#555}
+@media(max-width:480px){.contact-inline{min-height:28px}.contact-cta{padding:20px 0}.presentation-summary{padding:20px 0}}
+@media print{.contact-cta,.contact-footer,.contact-inline-wrap{display:none!important}}
