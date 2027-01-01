@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="同年齢・近い手取りの家計発信3事例から、住居・時間・安心の関係と生活選択を考察する。">
+<title>市井観測：生活選択の構造｜同じ手取りでも異なる生活選択 v0.2 / Everyday Life Observations: Different Life Choices at Similar Take-Home Pay | モノノミ研究所</title>
+<link rel="canonical" href="https://wakamin1972.github.io/research/everyday-life/2027-01-01-household-choice/"><style>* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #fff;
+  color: #222;
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+.page { max-width: 720px; margin: 0 auto; padding: 28px 24px; }
+header, footer { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; font-size: 12px; color: #666; }
+header span:first-child { color: #333; font-weight: 600; letter-spacing: .08em; }
+.identity { padding: 48px 0 28px; }
+h1 { margin: 0; font-size: clamp(28px, 5vw, 38px); line-height: 1.4; font-weight: 600; }
+.identity p { margin: 6px 0 0; color: #666; font-size: 14px; }
+.statement { border-top: 1px solid #ddd; padding: 24px 0; }
+h2 { margin: 0 0 20px; font-size: clamp(18px, 4vw, 23px); font-weight: 600; line-height: 1.65; }
+.statement p { margin: 0 0 14px; color: #555; font-size: 15px; }
+.statement p:last-child { margin-bottom: 0; }
+footer { border-top: 1px solid #ddd; padding-top: 16px; }
+@media (max-width: 480px) {
+  .page { padding: 20px; }
+  .identity { padding: 32px 0 22px; }
+  .statement { padding: 20px 0; }
+}
+
+/* Home page illustration: preserve the original framing on larger screens. */
+.home-hero { margin: 16px 0 0; aspect-ratio: 3 / 1; overflow: hidden; }
+.home-hero img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: right center; }
+.home-hero + .identity { padding-top: 24px; }
+@media (max-width: 480px) {
+  .home-hero { aspect-ratio: 16 / 9; }
+}
+
+/* Research documents: additive styles; the site-wide style.css stays unchanged. */
+.report-page { max-width: 820px; }
+.report-page a { color: inherit; text-underline-offset: .18em; }
+.report-page header a { font-weight: 600; letter-spacing: .08em; }
+.report-nav { border-top: 1px solid #ddd; padding: 14px 0; font-size: 14px; }
+.report-meta { color: #666; font-size: 13px; }
+.english-summary { border-block: 1px solid #ddd; padding: 24px 0; }
+.english-summary h2 { margin-bottom: 12px; }
+.english-summary h3 { margin: 18px 0 6px; font-size: 16px; }
+.english-summary p { margin: 0 0 14px; }
+.english-summary dt { font-weight: 600; }
+.english-summary dd { margin: 0 0 10px; }
+.report-body { padding: 22px 0; }
+.report-body h2 { margin: 34px 0 12px; }
+.report-body h3 { margin: 24px 0 10px; font-size: 18px; }
+.report-body p { margin: 0 0 15px; }
+.report-body li { margin-bottom: 6px; }
+.report-body hr { border: 0; border-top: 1px solid #ddd; margin: 30px 0; }
+.report-body .table-scroll { max-width: 100%; overflow-x: auto; margin: 16px 0 24px; }
+.report-body table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.report-body th, .report-body td { text-align: left; vertical-align: top; border-bottom: 1px solid #ddd; padding: 9px 10px; }
+.report-body th { background: #f5f5f5; font-weight: 600; }
+.report-body table:has(th:nth-child(4)) { min-width: 680px; }
+.report-body [id] { scroll-margin-top: 18px; }
+.report-page :focus-visible { outline: 2px solid #444; outline-offset: 3px; }
+@media (max-width: 480px) {
+  .report-body table { font-size: 13px; }
+  .report-body th, .report-body td { padding: 8px 6px; }
+}
+
+
+body {font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", "Noto Sans CJK JP", Meiryo, sans-serif;}
+.report-body blockquote {margin: 12px 0 22px; padding: 12px 16px; border-left: 3px solid #777; background: #f5f5f5;}
+.report-body blockquote p {margin:0;}
+.report-body table td:first-child {font-weight:500;}
+.report-body li[id^=R] {margin-bottom:11px;}
+@page {size:A4; margin:17mm 18mm 17mm;}
+@media print {
+ body {font-size:10pt; line-height:1.62; color:#222; }
+ .page.report-page {max-width:none; padding:0;}
+ header,footer {font-size:8pt;}
+ .identity {padding:11mm 0 5mm;}
+ h1 {font-size:24pt;}
+ .identity p {font-size:10pt;}
+ .report-nav {display:none;}
+ .report-body {padding:2mm 0;}
+ .report-body h2, .english-summary h2 {font-size:15pt; margin:6mm 0 2.5mm; break-after:avoid;}
+ .report-body h3 {font-size:11.5pt; margin:4mm 0 2mm; break-after:avoid;}
+ .report-body p {margin:0 0 3mm; orphans:3; widows:3;}
+ .report-body .table-scroll {margin:2.5mm 0 4mm; overflow:visible;}
+ .report-body table {font-size:9pt; min-width:0!important; table-layout:fixed;}
+ .report-body td,.report-body th {padding:1.7mm 2mm;}
+ tr {break-inside:avoid;}
+ thead {display:table-header-group;}
+ blockquote {break-inside:avoid;}
+ li {break-inside:avoid;}
+ .english-summary {padding:4mm 0;}
+ a {text-decoration:none;}
+ .report-body a {text-decoration:underline;}
+}
+.model-diagram{margin:10px 0 22px; border:1px solid #ddd; padding:10px; break-inside:avoid;} .model-diagram svg{display:block; max-width:100%; height:auto; font-family:inherit;} @media screen and (max-width:540px){.model-diagram{overflow-x:auto;} .model-diagram svg{min-width:480px;max-width:none;}} @media print {.model-diagram{margin:2mm 0 4mm; padding:2mm;}} 
+.report-body img {display:block;width:100%;height:auto;max-width:100%;margin:0 auto;}
+.report-body figure {margin:16px 0;break-inside:avoid;}
+.report-body figcaption {color:#555;font-size:13px;}
+.report-body img[src^="figures/"] {break-inside:avoid;}
+.report-body table:has(th:nth-child(8)) th:nth-child(1) {width:14%}
+.report-body table:has(th:nth-child(8)) th:nth-child(2) {width:7%}
+.report-body table:has(th:nth-child(8)) th:nth-child(8) {width:24%}
+@media print {
+ .report-body table:has(th:nth-child(8)) {font-size:8.4pt}
+ .report-body table:has(th:nth-child(8)) td,.report-body table:has(th:nth-child(8)) th {padding:1.5mm 1.2mm}
+ .report-body img[src^="figures/"] {max-height:115mm;object-fit:contain}
+ .report-body img+figcaption {font-size:8.5pt}
+ .report-body p:has(img) {break-inside:avoid}
+}
+
+.report-body table:has(th:nth-child(3)) th:first-child {width:22%;}
+.report-body table:has(th:nth-child(2)):not(:has(th:nth-child(3))) th:first-child {width:22%;}
+@media print {.report-body table {table-layout:fixed}.report-body table th {width:auto}.report-body th:first-child {width:22%}.report-body img {max-height:105mm;object-fit:contain}}</style></head>
+<body><div class="page report-page"><header><a href="../../../">MONONOMI LAB.</a><span>KYOTO, JAPAN</span></header>
+<main><article aria-labelledby="report-title"><section class="identity">
+<h1 id="report-title">市井観測：生活選択の構造｜同じ手取りでも異なる生活選択 v0.2</h1>
+<p>住居・時間・安心の関係から家計行動を捉える</p><p lang="en"><strong>Everyday Life Observations: Different Life Choices at Similar Take-Home Pay</strong></p>
+<p>モノノミ研究所 | 2027年1月1日 | v0.2<br>暫定研究記録（探索的事例研究・実証未実施）</p></section>
+<nav class="report-nav" aria-label="研究資料の導線"><a href="../../">研究資料一覧</a> ／ <a href="../">シリーズ索引</a> ／ <a href="../../series/">継続研究シリーズ</a> ／ <a href="research-v0.2.pdf">PDF</a> ／ <a href="README.md">Markdown原本</a> ／ <a href="#abstract" lang="en">English summary</a></nav>
+<div class="report-body"><p>研究ID：EV-20270101-HOUSEHOLD｜第1号</p>
+<h2 id="概要">概要</h2>
+<p>2026年12月に蓄積した市井観測146件のうち、構造化CSV100件から、同年齢（20代半ば）・手取り月18〜20万円の日本語による家計発信3件を抽出し、原文を再確認した。同じ年齢・近い所得でも、住居条件・労働時間・安心の基準により、家計管理と生活選択は異なる。数値は本人申告であり、母集団の分布や因果関係は示さない。</p>
+<p><strong>キーワード：</strong> 生活選択、家計、住居、認識・意思・所作、N=1</p>
+<h2 id="1-研究目的テーマ選定理由">1. 研究目的・テーマ選定理由</h2>
+<p>所得は生活選択を構成する一因子であって、生活そのものではない。近い所得と同年齢という共通条件を持つ事例の差異から、何を保ち、何を調整しようとしているかを観測する。世代特性を論証することではなく、所得・居住・仕事・時間・認識の関係について再観測可能な問いを得る。</p>
+<p>市井観測の対象は家計だけでなく、働き方、人間関係、居住地、学習、社会参加等の個人の生活選択全般である。本稿は家計を第1号のテーマとして扱う。</p>
+<h2 id="2-調査方法と対象範囲">2. 調査方法と対象範囲</h2>
+<p>2026年12月27日に収集した100件の観測記録から、同年齢（20代半ば）で手取りが近く、居住条件が異なる日本語による家計の本人発信3件を目的抽出した。投稿日は2026年2月・9月、原文再閲覧・照合日：2027年1月1日。既存URL3件の公開本文を再照合した。新規検索語0、追加収集なし。公開版は事例A〜Cとし、具体的な居住地・職種・性別・家計内訳・保有資産額など比較に不要な情報を省いた。</p>
+<h2 id="3-観測事例と出典">3. 観測事例と出典</h2>
+<div class="table-scroll" role="region" aria-label="観測データ表" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>事例・投稿月</th>
+<th>生活条件（自己申告）</th>
+<th>比較に必要な金額・原資料</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A／2026年2月</td>
+<td>家族と同居</td>
+<td>手取り月18万円、家族に定額を拠出。<a href="https://note.com/yubou__/n/n0b0120a3973b">原資料A：冒頭・固定費・毎月の貯金額</a></td>
+</tr>
+<tr class="even">
+<td>B／2026年2月</td>
+<td>単身、家賃補助・家族援助なし</td>
+<td>当月手取り18万円。家賃は手取りのおよそ4割。<a href="https://note.com/__chinochino__/n/nce6c47f134bf">原資料B：生活条件・今月の家計内訳</a></td>
+</tr>
+<tr class="odd">
+<td>C／2026年9月</td>
+<td>単身</td>
+<td>8月手取り約20万円。残業あり、支出記録には一部漏れあり。<a href="https://note.com/takenoko_love8/n/n6cf9fcdcaa11">原資料C：自己紹介・出費の合計と対策・手取りのお金</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>同居時の家族への拠出と単身時の家賃は同じ費目とはみなさない。残額・貯蓄・積立も異なる定義であり、単純な順位付けをしない。</p>
+<div class="table-scroll" role="region" aria-label="観測データ表" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>事例</th>
+<th>認識（本人記述の要約）</th>
+<th>意思・所作（本人記述の要約）・根拠</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A</td>
+<td>家計を大まかに把握することで不安が軽くなった。同居の影響も認識している。</td>
+<td>残額に下限を設け、固定費を自動入力し支出を調整。<a href="https://note.com/yubou__/n/n0b0120a3973b">原資料A：家計簿をつけて変わったこと・最後に</a></td>
+</tr>
+<tr class="even">
+<td>B</td>
+<td>家賃負担を認識したうえで立地と安心を優先し、一定額の貯蓄を単身生活の継続と結びつけている。</td>
+<td>貯蓄の下限を設け、収入や積立の見直しを検討（実行未確認）。<a href="https://note.com/__chinochino__/n/nce6c47f134bf">原資料B：家計内訳後の本文</a></td>
+</tr>
+<tr class="odd">
+<td>C</td>
+<td>弁当購入には自炊時間を省ける利点がある。仕事中は支出が減ると認識している。</td>
+<td>レシートを整理・家計を記録。自炊で食費を調整したい意向。<a href="https://note.com/takenoko_love8/n/n6cf9fcdcaa11">原資料C：出費の合計と対策・手取りのお金・まとめ</a></td>
+</tr>
+</tbody>
+</table></div>
+<p><img src="figures/life-choice-relations.png" alt="図1. 同じ所得から異なる生活条件・選択へ" /></p>
+<p><strong>図1（観測事例と考察）</strong>：事例A・Bの手取りはともに18万円だが、住居条件と本人の重視する点が異なる。上段は本人記述の要約・下段は研究上の考察。因果未検証。出典：<a href="https://note.com/yubou__/n/n0b0120a3973b">原資料A：冒頭・固定費・家計簿をつけて変わったこと</a>／<a href="https://note.com/__chinochino__/n/nce6c47f134bf">原資料B：生活条件・今月の家計内訳と後続本文</a>。</p>
+<h2 id="4-評価解釈">4. 評価・解釈</h2>
+<p>事例AとBでは年齢・申告手取りが一致するが、家族との住居関係、賃料負担、保障、安心の定義が異なる。事例Bは住居の立地と安心を選択したと明示しており、高い家賃を単純に非合理とは評価できない。事例Aは家計簿を日々の安心につなげている。事例Cは食費と調理時間の交換を言語化しており、労働時間が増えることを支出機会の減少と結びつけている。</p>
+<p>つまり、家計の分析対象を金額だけにすると、時間、住居、家族関係、安心という別の構成因子が消える。節約という同じ行動でも、何を維持するための節約かは事例によって異なり得る。ただし、違いの原因や本人の潜在的な心理は確定できない。</p>
+<h2 id="5-構造時間に関する仮説">5. 構造・時間に関する仮説</h2>
+<p>仮説H-EV-001（v0.1 H1）：同じ所得であっても、固定的支出、家族との関係、時間制約、安心の基準の組み合わせが異なれば、実際に選択できる生活の範囲は異なる。居住契約・雇用・物価が変われば、その関係も変質する可能性がある。</p>
+<p>代替説明：発信した月の収入・支出の一時的変動、家計項目の定義、年齢以外の経歴、発信目的などが異なる。実家同居が必ず本人の安心を増やすわけでも、単身が必ず自由を増やすわけでもない。</p>
+<h2 id="6-新たな気づき蓄積する研究資産">6. 新たな気づき・蓄積する研究資産</h2>
+<p>同じ収入や消費額を比較する前に、本人がどのように「残せた」「安心した」「時間を節約した」と捉えているかを分けて記録する必要がある。今回3件の確認済み事例を、記録時点、原文再閲覧日、根拠箇所、本人記述、解釈区分を分けた再観測用の初期資料とする。用語辞書に「家族拠出と家賃」「予定と実施」「残額と貯蓄」「金銭費用と時間費用」を登録候補とする。</p>
+<p>次回以降は、日本語圏の家計本人発信から同じ年齢・所得帯の新しい事例を、同じ条件で再観測し、対照・反例の蓄積を行う。過去投稿の日付と収集日を区別し、同じ人物の継続追跡は行わない。時点の異なる事例は、比較可能な定義を満たす場合のみ比較する。</p>
+<h3 id="61-過去の観測仮説との再検証">6.1 過去の観測・仮説との再検証</h3>
+<div class="table-scroll" role="region" aria-label="観測データ表" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>判定</th>
+<th>過去との関係・根拠</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>修正</td>
+<td>事例A〜Cの本人記述について、残額・住居費・時間費用の比較条件を再確認し、定義を区別。原資料は第3節の各行に示した。</td>
+</tr>
+<tr class="even">
+<td>判断保留</td>
+<td><a href="https://wakamin1972.github.io/research/normalcy-demographics/2026-12-31-purposes-of-work/">当たり前の人口動態：働く目的 v0.2</a> の2021年18〜29歳・収入目的75.4%（n=203、問17、<a href="https://survey.gov-online.go.jp/r03/r03-life/gairyaku.pdf#page=46">p.45</a>）と本3事例。統計は主目的の選択、事例は家計認識・所作。設問・標本・時点が異なり、補強／反証の根拠としない。</td>
+</tr>
+<tr class="odd">
+<td>判断保留</td>
+<td>本レポートのH-EV-001。3事例は同じ原資料の再整理であり、独立した新規補強ではない。因果・経時変化の検証には追加の比較可能な事例が必要。</td>
+</tr>
+</tbody>
+</table></div>
+<p>再検証は2027年1月1日に確認した原資料と既存研究の照合に基づく。反証に該当する独立資料は今回はない。</p>
+<h3 id="プライバシーと原資料">プライバシーと原資料</h3>
+<p>本研究は本人が公開した記述に基づく事例研究であり、個人の評価を目的としない。公開された本人の記述を必要最小限の要約として使用し、個人名・性別・職種・具体的居住地・保有資産・詳細な家計明細は転載しない。事例ラベルは氏名ではない。出典URLは検証可能性のため当該記事への直接リンクを残すため、発信者の公開アカウントに到達できる（完全匿名化ではない）。本人の推測・個人追跡・他資料との同定は行わない。引用は逐語転載ではなく要約と必要最小限の本人申告数値のみである。</p>
+<h2 id="7-観測上の限界">7. 観測上の限界</h2>
+<p>目的抽出の3例、単一媒体、自己申告、投稿意欲による偏りがある。地域・家族環境は一致しておらず、収入の長期推移や家計画像の全項目は検証していない。2026年2月と9月の投稿を時系列の変化として扱わず、日本全体やZ世代全体の特徴、政策効果、因果関係を断定しない。</p>
+<h2 id="8-次に考えたい問い">8. 次に考えたい問い</h2>
+<ul>
+<li>同じ所得・家賃負担でも、生活の安心が異なる事例にはどんな関係性があるか。</li>
+<li>何を節約するかという選択に、労働時間と家事時間の関係はどう作用するか。</li>
+<li>世帯の形態が変わると「自立」という認識自体はどう変わるのか。</li>
+</ul>
+<h2 id="参考文献観測資料">参考文献・観測資料</h2>
+<ul>
+<li>note本人発信（2026年2月）<a href="https://note.com/yubou__/n/n0b0120a3973b">原資料A</a></li>
+<li>note本人発信（2026年2月）<a href="https://note.com/__chinochino__/n/nce6c47f134bf">原資料B</a></li>
+<li>note本人発信（2026年9月）<a href="https://note.com/takenoko_love8/n/n6cf9fcdcaa11">原資料C</a></li>
+</ul>
+<p>各原資料の公開本文を2027年1月1日に再確認。該当箇所は第3節に併記。</p>
+<h2 id="abstract" lang="en">Abstract</h2>
+<p>Three self-reported household-budget accounts from Japanese-language writers of the same age (mid-twenties) are compared to explore how housing arrangements, time constraints and personal definitions of security relate to different choices at similar take-home pay. The observations suggest additional dimensions for subsequent case comparisons, rather than a causal or population-level conclusion.</p>
+<p><strong>Keywords:</strong> everyday life, household budget, housing, life choices, qualitative observation</p>
+<h2 id="更新履歴">更新履歴</h2>
+<div class="table-scroll" role="region" aria-label="観測データ表" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>版</th>
+<th>日付</th>
+<th>変更内容</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>v0.1</td>
+<td>2027-01-01</td>
+<td>初稿、3事例の原資料確認</td>
+</tr>
+<tr class="even">
+<td>v0.2</td>
+<td>2027-01-01</td>
+<td>正式名称、仮説・再検証判定を追加。公開用に比較に不要な個人情報を省略し、原資料への導線を保持。新規データなし</td>
+</tr>
+</tbody>
+</table></div>
+</div></article>
+<nav class="report-nav" aria-label="研究一覧へ戻る"><a href="../">シリーズ索引へ</a> ／ <a href="../../series/">継続研究シリーズ</a> ／ <a href="../../">研究資料一覧へ</a></nav></main>
+<footer><span>© 2027 モノノミ研究所</span><span>Research Archive</span></footer></div>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "2702b9d81c5f4c2688cbb60c3e3d113e"}'></script><!-- End Cloudflare Web Analytics -->
+</body></html>
