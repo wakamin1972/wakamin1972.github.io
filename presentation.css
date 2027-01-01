@@ -18,3 +18,32 @@ footer{flex-wrap:wrap;gap:8px 12px}
 .research-top-result{font-size:14px;color:#555}
 @media(max-width:480px){.contact-inline{min-height:28px}.contact-cta{padding:20px 0}.presentation-summary{padding:20px 0}}
 @media print{.contact-cta,.contact-footer,.contact-inline-wrap{display:none!important}}
+
+/* 研究成果提示 v0.3 候補（既存デザイン継承） */
+.latest-research-list{list-style:none;padding:0;margin:0}
+.latest-research-list li{padding:11px 0 12px;border-bottom:1px solid #e5e5e5}
+.latest-research-list li:last-child{border-bottom:0;padding-bottom:0}
+.latest-research-date,.research-edition-note{font-size:12px!important;color:#666}
+.latest-research-list h3{font-size:16px;margin:2px 0 4px;line-height:1.65;font-weight:600}
+.latest-research-list p{font-size:14px;line-height:1.65;margin:0;color:#555}
+.research-title-link{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;overflow-wrap:anywhere}
+.research-title-link:hover{text-decoration-thickness:2px}
+.research-list-files,.research-file-links{font-size:14px;color:#444;margin:9px 0 12px}
+.research-file-links{padding-bottom:10px}
+.research-list-files p,.research-file-links p{margin:0 0 6px;font-size:14px}
+.research-list-files a,.research-file-links a,.research-toc a{color:inherit;text-underline-offset:3px;overflow-wrap:anywhere}
+.research-originals{font-size:13px;color:#666;margin:4px 0 8px}
+.research-originals summary,.research-toc summary{cursor:pointer;line-height:1.8;padding:6px 0}
+.research-originals summary{min-height:32px}
+.research-originals[open] p{padding:2px 0 5px 14px}
+.research-toc{border-top:1px solid #ddd;border-bottom:1px solid #ddd;padding:8px 0;margin:0 0 22px;font-size:15px}
+.research-toc summary{font-weight:600;min-height:44px}
+.research-toc summary span{font-weight:400;color:#666;font-size:12px}
+.research-toc ol{list-style:none;padding:0 0 0 12px!important;margin:4px 0 12px!important}
+.research-toc li{margin:0!important;padding:0}
+.research-toc li a{display:block;padding:5px 0;min-height:32px;font-size:14px;line-height:1.55}
+.research-title-link:focus-visible,.research-toc summary:focus-visible,.research-originals summary:focus-visible,.research-toc a:focus-visible{outline:2px solid #333;outline-offset:3px}
+@media(max-width:480px){.research-toc li a{min-height:44px;padding:10px 0}.research-originals summary{min-height:44px;padding:10px 0}.latest-research-list h3{font-size:16px}}
+@media print{.research-toc,.research-file-links,.research-list-files{display:none!important}}
+
+.research-list-files a,.research-file-links a{display:inline-block;white-space:nowrap;max-width:100%}
